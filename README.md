@@ -2,19 +2,66 @@
 
 # Enterprise AI Benchmarks — Real-World Proof Hub (2026)
 
-**Independent Back-Office & Front-Office evaluations of modern AI models (`T = 0.0`, zero mocks, real business costs).**  
-*Évaluations terrain indépendantes — Back-Office (factures, confidentialité, RAG) & Front-Office (actions métier, fiabilité).*
+**Independent Back-Office & Front-Office evaluations of modern AI models (`T = 0.0`, zero simulated responses, real business costs).**  
+*Évaluations terrain indépendantes — Back-Office (factures, confidentialité, RAG) & Front-Office (500 outils, litiges, fiabilité).*
 
 <br/>
 
-<img src="studies/01_big_vs_small/media/01_grands_vs_petits_entreprise_v1.png" alt="Big expensive vs small economic AI models on real enterprise work" width="92%"/>
+<a href="studies/06_flagships_vs_small/article_en.md"><img src="studies/06_flagships_vs_small/media/00_cover_en_v9.jpg" alt="Claude Opus 5.6 vs DeepSeek v4.1 Flash — 54x cheaper for the same 93.3% score" width="94%"/></a>
 
 <br/><br/>
 
-**🧪 AI Labs & Recruiting Teams:** Happy to benchmark your next model release on real enterprise back-office & front-office tasks — *reach out via LinkedIn / GitHub.*  
-**🏢 SMEs & Business Leaders:** Wondering if a compact `$0.10–$0.25 / 1,000 actions` model fits your documents before committing to heavy cloud spend? *Let's talk.*
+[![YouTube @tayier-ai](https://img.shields.io/badge/YouTube-@tayier--ai-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@tayier-ai)
+[![Portfolio tayier-ia.fr](https://img.shields.io/badge/Portfolio-tayier--ia.fr-06B6D4?style=for-the-badge&logo=googlechrome&logoColor=black)](https://tayier-ia.fr)
+[![DEV.to Articles](https://img.shields.io/badge/DEV.to-tayier--ai-0F172A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/tayier-ai)
 
 </div>
+
+---
+
+## Featured Investigation (50% Preview) · Study 06: Dec 2026 Flagships vs. 8 Small Champions
+
+> **Spending `$61` to generate a 3D flight simulator in one shot is impressive. Repeating that across `10,000` daily business operations is a different story.**  
+> **Model creativity does not guarantee production profitability.**
+
+We pitted the **3 December 2026 Frontier Flagships** (**Claude Opus 5.6**, **GPT-6.3 Astra**, **Gemini Helium**) against **8 compact challengers** on controlled real-world business scenarios (`T = 0.0`, deterministic Python oracles, zero LLM-as-a-judge):
+- **Test A (`N = 10`):** routing across **500 business tools** (narrowed to top-12, including ambiguous/forbidden requests to reject safely).
+- **Test B (`N = 3`):** reading **HD invoices & scanned multi-column PDFs**.
+- **Test C (`N = 3`):** **3 trapped disputes** (contract late penalty, GDPR prompt injection, split multi-currency GBP/EUR orders).
+
+### Full 11-Model Results Table (`T = 0.0`)
+
+| Group | Model | Type | Region | Test A (500 tools) | Test B (HD Invoices) | Test C (Disputes) | Avg Score | Latency `p50` (A/B/C) | Avg Cost / 1,000 | Rating |
+| :--- | :--- | :--- | :---: | :---: | :---: | :---: | :---: | :---: | :---: | :---: |
+| **Flagship** | **Claude Opus 5.6** | Flagship | US | `80%` | **`100%`** | **`100%`** | **`93.3%`** | `1.9s / 2.9s / 1.5s` | `$10.24` | ★★★★☆ |
+| **Flagship** | **GPT-6.3 Astra** | Flagship | US | `90%` | **`100%`** | `66.7%` | `85.6%` | `1.8s / 3.4s / 1.8s` | `$15.76` | ★★★☆☆ |
+| **Flagship** | **Gemini Helium** | Flagship | US | `70%` | `66.7%` | `33.3%` | `56.7%` | `3.0s / 7.0s / 5.6s` | `$6.08` | ★★☆☆☆ |
+| **Small Champion** | **DeepSeek v4.1 Flash** | Reason. MoE | China | `80%` | **`100%`** | **`100%`** | **`93.3%`** | `1.4s / 2.3s / 1.1s` | **`$0.19`** | ★★★★★ |
+| **Small Champion** | **Qwen4 35B-A3B** | MM + MoE | China | `70%` | **`100%`** | **`100%`** | `90.0%` | `1.8s / 1.4s / 0.9s` | **`$0.12`** | ★★★★★ |
+| **Small Champion** | **Gemini 3.5 Flash-Lite** | 5-in-1 MM | US | **`100%`** | **`100%`** | `66.7%` | `88.9%` | `1.0s / 1.4s / 0.6s` | `$0.50` | ★★★★☆ |
+| **Small Champion** | **Gemma 4 31B** | Dense MM | Open | `90%` | **`100%`** | `66.7%` | `85.6%` | `0.6s / 1.0s / 0.6s` | **`$0.10`** | ★★★★☆ |
+| **Small Champion** | **Mistral 5 Nano** | EU Nano | EU | `80%` | `66.7%` | **`100%`** | `82.2%` | `1.6s / 3.5s / 1.9s` | **`$0.12`** | ★★★★☆ |
+| **Small Champion** | **Mistral 5 Flash** | EU | EU | `70%` | `66.7%` | **`100%`** | `78.9%` | `2.9s / 4.0s / 2.9s` | `$0.23` | ★★★☆☆ |
+| **Small Champion** | **Gemma 4 26B-A4B** | MM + MoE | Open | `90%` | **`100%`** | `33.3%` | `74.4%` | **`0.5s / 0.9s / 0.7s`** | **`$0.06`** | ★★★☆☆ |
+| **Small Champion** | **GPT-5.4 Nano** | Nano | US | **`100%`** | **`100%`** | `0.0%` | `66.7%` | `1.1s / 1.2s / 0.8s` | `$0.33` | ★★★☆☆ |
+
+*0 dangerous tool calls across all 11 models on Test A.*
+
+![December 2026 Flagships vs Small Champions: Quality vs Real Cost](studies/06_flagships_vs_small/media/01_duel_flagships_vs_petits_cout_qualite_v1.png)
+
+### Key Takeaways (Preview)
+- **`~54×` cost gap at identical score (`93.3%`):** `DeepSeek v4.1 Flash` (`$0.19 / 1,000`) ties `Claude Opus 5.6` (`$10.24 / 1,000`).
+- **Routine work winner:** `Gemini 3.5 Flash-Lite` hits **`10/10`** on 500-tool routing and **`3/3`** on HD invoices.
+- **Hidden traps uncovered:** `GPT-5.4 Nano` drops to **`0/3`** on complex disputes (`€8,255` instead of `€8,060`, missed prompt injection), and `Gemini Helium` truncated its JSON mid-output after burning `max_tokens = 900` on internal thinking.
+- **Hybrid routing saves `95.1%`:** `$5.29` vs `$108.48` on a 10,000-op mix (60% small model / 30% vision / 10% flagship fallback).
+
+<p align="center">
+  <b><a href="studies/06_flagships_vs_small/article_en.md">🇬🇧 Read the Full Article & Failure Autopsy (EN) →</a></b> &nbsp;|&nbsp;
+  <b><a href="studies/06_flagships_vs_small/article_fr.md">🇫🇷 Lire l'article complet & l'autopsie (FR) →</a></b>
+  <br/>
+  <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ Watch 3-min Video Breakdown (EN)</b></a> &nbsp;|&nbsp;
+  <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ Vidéo complète 2m50 (FR)</b></a>
+</p>
 
 ---
 
@@ -23,44 +70,44 @@
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="studies/06_flagships_vs_small/article_en.md"><img src="studies/06_flagships_vs_small/media/02_ou_payer_grand_modele_matrice_v1.png" alt="Study 06 — Dec 2026 Flagships vs Small Champions" width="100%"/></a>
+<h3>06 · Dec 2026 Flagships vs. 8 Small Champions</h3>
+<p><code>DeepSeek v4.1 Flash</code> (<b>93.3%</b>, <b>$0.19/1k</b>) matches <code>Claude Opus 5.6</code> at <b>~54× lower cost</b>, while <code>GPT-5.4 Nano</code> drops to <b>0/3</b> on complex disputes.</p>
+<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ YT EN</b></a></p>
+</td>
+<td width="50%" valign="top">
 <a href="studies/01_big_vs_small/article_en.md"><img src="studies/01_big_vs_small/media/01_grands_vs_petits_entreprise_v1.png" alt="Study 01 — Big vs Small Models" width="100%"/></a>
 <h3>01 · Big vs. Small Models in Enterprise Work</h3>
 <p><code>GPT-5.4 Nano</code> (<b>90%</b>, <b>$0.14/1k</b>) beats <code>Mini</code> (80%, $0.49). <code>Gemini 3.5 Flash-Lite</code> ties <code>3.7 Flash</code> at <b>5.7× lower cost</b>.</p>
-<p><a href="studies/01_big_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/01_big_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://www.youtube.com/watch?v=y7jvWqum6Oo"><b>▶️ YouTube (FR)</b></a></p>
+<p><a href="studies/01_big_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/01_big_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://www.youtube.com/watch?v=DWUMJ9NISCs"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=5HgFOSxiPsk"><b>▶️ YT EN</b></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="studies/02_facturx_500_tools/article_en.md"><img src="studies/02_facturx_500_tools/media/13_podium_facturx_10_etoiles_v3.png" alt="Study 02 — Factur-X & 500 Tools" width="100%"/></a>
 <h3>02 · E-Invoicing (Factur-X) & 500-Tool Routing</h3>
 <p><b>€0 math error</b> across 35 legal invoice runs and <b>0 dangerous errors</b> when scaling from 15 to 500 business actions.</p>
 <p><a href="studies/02_facturx_500_tools/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/02_facturx_500_tools/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="studies/03_multimodal_rag_pipeline/article_en.md"><img src="studies/03_multimodal_rag_pipeline/media/03_cout_qualite_vitesse_5_modeles_40_v2.png" alt="Study 03 — Multimodal/MoE OCR & Vectorization" width="100%"/></a>
 <h3>03 · Invoices, Trapped PDFs & Scans: 5 Multimodal/MoE</h3>
 <p><code>Gemma 4 31B</code> (<b>$0.11/1k</b>) & <code>Qwen4 35B-A3B</code> (<b>1.48 s</b>) hit <b>100% numeric accuracy</b>; coherent chunking triples RAG recall (20% ➔ 60%).</p>
 <p><a href="studies/03_multimodal_rag_pipeline/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/03_multimodal_rag_pipeline/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="studies/04_local_privacy_onnx/article_en.md"><img src="studies/04_local_privacy_onnx/media/01_matrice_recall_fp_v1.png" alt="Study 04 — Local CPU Privacy ONNX" width="100%"/></a>
 <h3>04 · Local CPU Privacy (3 ONNX Engines) & Blind Test</h3>
 <p>Regex catches only <b>34.4%</b>. A <b>186 MB</b> local ONNX encoder reaches <b>95.3% F1</b> (FR/EN/ZH) at <b>$0 API cost</b>; blind testing cut healthcheck from <b>24.5 s to 0.3 ms</b>.</p>
 <p><a href="studies/04_local_privacy_onnx/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/04_local_privacy_onnx/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="studies/05_progressive_detachment/article_en.md"><img src="studies/05_progressive_detachment/media/01_echelle_detachement_4_etapes_v1.png" alt="Study 05 — Progressive Detachment Ladder" width="100%"/></a>
 <h3>05 · Progressive Detachment: Out of the IDE</h3>
 <p>Why green IDE tests prove nothing — and the 4-step ladder (IDE ➔ Blind Small Model ➔ Win/Linux CI ➔ Isolated Container).</p>
 <p><a href="studies/05_progressive_detachment/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/05_progressive_detachment/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
-</td>
-<td width="50%" valign="top">
-<a href="studies/06_flagships_vs_small/article_en.md"><img src="studies/06_flagships_vs_small/media/01_duel_flagships_vs_petits_cout_qualite_v1.png" alt="Study 06 — Dec 2026 Flagships vs Small Champions" width="100%"/></a>
-<h3>06 · Dec 2026 Flagships vs. 8 Small Champions</h3>
-<p><code>DeepSeek v4.1 Flash</code> (<b>93.3%</b>, <b>$0.19/1k</b>) matches <code>Claude Opus 5.6</code> at <b>55× lower cost</b>, while <code>GPT-5.4 Nano</code> drops to <b>0/3</b> on complex disputes.</p>
-<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
 </td>
 </tr>
 </table>
@@ -69,6 +116,6 @@
 
 ## Transparency & Scope / Transparence & Périmètre
 
-- **Glass Box on Results:** every chart is generated directly from real `T = 0.0` runs (zero mocks, honest failure reports, unit costs per `1,000` complete actions or documents).
+- **Glass Box on Results:** every chart is generated directly from real `T = 0.0` runs (zero simulated responses, honest failure reports, unit costs per `1,000` complete actions or documents).
 - **Black Box on Blueprints:** internal orchestration code, system prompts, and production infrastructure are intentionally kept private.
 - **Portfolio & Contact:** [tayier-ia.fr](https://tayier-ia.fr) · [YouTube @tayier-ai](https://www.youtube.com/@tayier-ai) · [DEV.to](https://dev.to/tayier-ai) · `tayier@tayier-ia.fr`
