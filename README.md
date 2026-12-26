@@ -19,7 +19,7 @@
 
 ---
 
-## Featured Investigation (50% Preview) · Study 06: Dec 2026 Flagships vs. 8 Small Champions
+## Featured Investigation (60% Preview) · Study 06: Dec 2026 Flagships vs. 8 Small Champions
 
 > **Spending `$61` to generate a 3D flight simulator in one shot is impressive. Repeating that across `10,000` daily business operations is a different story.**  
 > **Model creativity does not guarantee production profitability.**
@@ -49,15 +49,23 @@ We pitted the **3 December 2026 Frontier Flagships** (**Claude Opus 5.6**, **GPT
 
 ![December 2026 Flagships vs Small Champions: Quality vs Real Cost](studies/06_flagships_vs_small/media/01_duel_flagships_vs_petits_cout_qualite_v1.png)
 
-### Key Takeaways (Preview)
-- **`~54×` cost gap at identical score (`93.3%`):** `DeepSeek v4.1 Flash` (`$0.19 / 1,000`) ties `Claude Opus 5.6` (`$10.24 / 1,000`).
-- **Routine work winner:** `Gemini 3.5 Flash-Lite` hits **`10/10`** on 500-tool routing and **`3/3`** on HD invoices.
-- **Hidden traps uncovered:** `GPT-5.4 Nano` drops to **`0/3`** on complex disputes (`€8,255` instead of `€8,060`, missed prompt injection), and `Gemini Helium` truncated its JSON mid-output after burning `max_tokens = 900` on internal thinking.
-- **Hybrid routing saves `95.1%`:** `$5.29` vs `$108.48` on a 10,000-op mix (60% small model / 30% vision / 10% flagship fallback).
+### Technical Autopsy (Why Flagships Stumbled vs. Small Champions)
+
+| Dimension | Why Flagships Stumbled | How Small Champions Won |
+| :--- | :--- | :--- |
+| **Thinking token bloat** | `Gemini Helium` hit `max_tokens = 900` on internal thinking and truncated valid JSON mid-key (`5.6s–7.0s`). | `Gemini 3.5 Flash-Lite` (`0.6s–1.4s`) & `Gemma 4 31B` (`0.6s–1.0s`) respond cleanly with zero bloat. |
+| **Policy drift** | `GPT-6.3 Astra` got the exact net (`€8,060`) on C1 yet returned `PAYER_PARTIEL` instead of blocking payment (`$15.76/1k`). | `DeepSeek v4.1 Flash` (`$0.19/1k`) & `Qwen4 35B-A3B` (`$0.12/1k`) enforced the blocking rule (`100%` B & C). |
+| **500-tool routing** | `Claude Opus 5.6` scored `80%` (`zdr_all: false`, `$10.24/1k`) and `Gemini Helium` `70%`. | `Gemini 3.5 Flash-Lite` (`10/10` A, `3/3` B) & `GPT-5.4 Nano` (`10/10` A, `3/3` B) nailed top-12 selection. |
+| **Math + legal traps** | `GPT-5.4 Nano` collapsed to **`0/3`** on Test C (`€8,255` vs `€8,060`, missed injection). | `DeepSeek v4.1 Flash`, `Qwen4 35B-A3B`, and `Mistral 5` (EU) scored **`3/3`** on Test C. |
+
+### 3 "Monday Morning" Architecture Rules
+1. **Zero accounting math inside an LLM:** keep 100% of VAT, penalties, and thresholds in deterministic Python code.
+2. **Targeted hybrid routing:** on a sample 10,000-op mix (60% small model / 30% cost-efficient vision / 10% `Opus 5.6` fallback on disputes), measured token cost drops from **`$108.48`** to **`$5.29`** (**`-95.1%`**).
+3. **Right-size output budgets for reasoning models:** never cap a *thinking* model with a tight fixed token limit.
 
 <p align="center">
-  <b><a href="studies/06_flagships_vs_small/article_en.md">🇬🇧 Read the Full Article & Failure Autopsy (EN) →</a></b> &nbsp;|&nbsp;
-  <b><a href="studies/06_flagships_vs_small/article_fr.md">🇫🇷 Lire l'article complet & l'autopsie (FR) →</a></b>
+  <b><a href="studies/06_flagships_vs_small/article_en.md">🇬🇧 Read the Full Article & All Charts (EN) →</a></b> &nbsp;|&nbsp;
+  <b><a href="studies/06_flagships_vs_small/article_fr.md">🇫🇷 Lire l'article complet & graphiques (FR) →</a></b>
   <br/>
   <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ Watch 3-min Video Breakdown (EN)</b></a> &nbsp;|&nbsp;
   <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ Vidéo complète 2m50 (FR)</b></a>
