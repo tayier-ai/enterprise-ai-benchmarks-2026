@@ -1,0 +1,32 @@
+{
+  "study_id": "48",
+  "slug": "audit_muse_500m_tokens",
+  "subject": "Muse (Meta AI Agent)",
+  "date": "2026-12-28",
+  "quota_weekly_tokens": 500000000,
+  "days_to_exhaust": 5,
+  "weeks_observed": 2,
+  "next_cycle_used_pct": 18,
+  "next_cycle_remaining_tokens": 409000000,
+  "next_cycle_consumed_tokens": 91000000,
+  "memory_chars_before": 1489670,
+  "memory_chars_after": 232584,
+  "memory_reduction_pct": 84.4,
+  "logs_chars_before": 1262790,
+  "logs_chars_after": 12303,
+  "logs_reduction_pct": 99.0,
+  "contacts_total": 60,
+  "contacts_corrupted": 15,
+  "contacts_corruption_pct": 25.0,
+  "two_castles": {
+    "recent_max_chars": 8000,
+    "recent_exchanges": 30,
+    "old_max_chars": 4000
+  },
+  "waste_sources": [
+    "Relecture nocturne (~01:00) de tout l'historique",
+    "Opérations répétées entre espaces de travail",
+    "Rapports « rien de nouveau » générés en boucle",
+    "Résumés relus en boucle au lieu d'une mémoire structurée"
+  ]
+}
