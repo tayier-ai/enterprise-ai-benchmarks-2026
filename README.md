@@ -73,16 +73,24 @@ We pitted the **3 December 2026 Frontier Flagships** (**Claude Opus 5.6**, **GPT
 
 ---
 
-## Visual Benchmark Index / Galerie des 6 Études Phares
+## Visual Benchmark Index / Galerie des 7 Études Phares
 
 <table>
 <tr>
 <td width="50%" valign="top">
+<a href="studies/48_audit_muse_500m_tokens/README.md"><img src="studies/48_audit_muse_500m_tokens/media/thumb_48_en_v9_unique.jpg" alt="Study 48 — Meta Muse 500M Tokens in 5 Days" width="100%"/></a>
+<h3>48 · Meta Muse: 500M Tokens in 5 Days (Field Audit)</h3>
+<p><b>−84% memory</b> (1.49M ➔ 232k chars), <b>−99% logs</b>, <b>15/60 wrong contacts</b> caught from summaries, plus <b>3 copy-paste prompts</b>.</p>
+<p><a href="studies/48_audit_muse_500m_tokens/article_48_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/48_audit_muse_500m_tokens/article_48_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://github.com/tayier-ai/audit-muse"><b>📦 Standalone Repo</b></a></p>
+</td>
+<td width="50%" valign="top">
 <a href="studies/06_flagships_vs_small/article_en.md"><img src="studies/06_flagships_vs_small/media/02_ou_payer_grand_modele_matrice_v1.png" alt="Study 06 — Dec 2026 Flagships vs Small Champions" width="100%"/></a>
 <h3>06 · Dec 2026 Flagships vs. 8 Small Champions</h3>
 <p><code>DeepSeek v4.1 Flash</code> (<b>93.3%</b>, <b>$0.19/1k</b>) matches <code>Claude Opus 5.6</code> at <b>~54× lower cost</b>, while <code>GPT-5.4 Nano</code> drops to <b>0/3</b> on complex disputes.</p>
-<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ YT EN</b></a></p>
+<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 FR</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 EN</b></a> · <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ YT EN</b></a></p>
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <a href="studies/01_big_vs_small/article_en.md"><img src="studies/01_big_vs_small/media/01_grands_vs_petits_entreprise_v1.png" alt="Study 01 — Big vs Small Models" width="100%"/></a>
 <h3>01 · Big vs. Small Models in Enterprise Work</h3>
