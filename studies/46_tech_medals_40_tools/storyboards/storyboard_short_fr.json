@@ -1,0 +1,259 @@
+{
+  "study_id": "46",
+  "format_key": "short",
+  "lang": "fr",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "DeepSeek vs Claude Opus 5.6 : 40 outils IA classés en 4 médailles (54× moins cher)",
+  "subtitle": "Or, Argent, Bronze & Perdants sur LLM, RGPD CPU, doc & QA",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/article_46_fr_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+26%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/thumb_46_fr_v10_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/thumb_46_fr_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "DeepSeek v4.1 Flash atteint 93,3 % à $0,19/1k soit 54,6× moins cher que Claude Opus 5.6 ($10,24/1k)",
+      "source_ref": "article_46_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "GPT-6.3 Astra coûte $15,76/1k (67 % en litiges) et GPT-5.4 Nano chute à 0/3 en litiges",
+      "source_ref": "article_46_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "Sur CPU sans GPU, nym-pii-q4 + Regex atteint 95,3 % F1 dans 235,8 Mo vs 1 706,4 Mo pour GLiNER",
+      "source_ref": "article_46_fr_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "PALMARÈS IA 2026",
+      "headline": "40 outils testés : pourquoi les stars coûtent 54× trop cher",
+      "highlight": "54×",
+      "narration": "Après quarante technologies testées en entreprise, certaines stars coûtent cinquante-quatre fois plus cher tout en réussissant moins bien.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "4 Médailles dont une médaille Perdants · T = 0.0",
+        "hero_stat": "54,6×",
+        "hero_unit": "moins cher à score égal · 7× moins de RAM"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "CE QUI A ÉTÉ TESTÉ",
+      "headline": "Zéro brochure : 4 bancs d'essai en conditions réelles",
+      "highlight": "4 bancs",
+      "narration": "Aucune brochure marketing ici : chaque outil a passé quatre épreuves réelles sur outils, factures, litiges piégés et anonymisation sans carte graphique.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "LLM métier (outils & factures)",
+            "desc": "Sélection d'outils, factures et 3 litiges piégés"
+          },
+          {
+            "title": "RGPD CPU sans GPU",
+            "desc": "4 moteurs locaux sur 20 cas français, anglais, chinois"
+          },
+          {
+            "title": "Documents, Backend & QA",
+            "desc": "Mesure exacte de mémoire RAM et coûts API"
+          }
+        ],
+        "caption": "Or, Argent, Bronze et 4e médaille : les Perdants éliminés"
+      }
+    },
+    {
+      "scene_id": "s03_table_llm",
+      "kind": "table_compare",
+      "chapter": "MÉDAILLES LLM MÉTIER",
+      "headline": "DeepSeek v4.1 égale Opus 5.6 à 93,3 % pour $0,19/1k",
+      "highlight": "$0,19/1k",
+      "narration": "DeepSeek v quatre point un égale exactement Claude Opus cinq six à quatre-vingt-treize virgule trois pour cent, pour dix-neuf centimes les mille contre dix dollars vingt-quatre.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Modèle",
+          "Outils/Fact.",
+          "Litiges",
+          "Coût / 1k"
+        ],
+        "rows": [
+          {
+            "name": "DeepSeek v4.1 Flash",
+            "badge": "OR",
+            "highlight": true,
+            "cells": [
+              "80% / 100%",
+              "100 %",
+              "$0,19"
+            ]
+          },
+          {
+            "name": "Gemini 3.5 Flash-Lite",
+            "badge": "OR MM",
+            "highlight": true,
+            "cells": [
+              "100% / 100%",
+              "67 %",
+              "$0,50"
+            ]
+          },
+          {
+            "name": "Qwen4 35B-A3B",
+            "badge": "ARGENT",
+            "cells": [
+              "70% / 100%",
+              "100 %",
+              "$0,12"
+            ]
+          },
+          {
+            "name": "Mistral 5 Flash",
+            "badge": "ARGENT UE",
+            "cells": [
+              "70-80% / 67%",
+              "100 %",
+              "$0,23"
+            ]
+          },
+          {
+            "name": "Claude Opus 5.6",
+            "badge": "BRONZE",
+            "cells": [
+              "80% / 100%",
+              "100 %",
+              "$10,24"
+            ]
+          },
+          {
+            "name": "GPT-6.3 Astra",
+            "badge": "PERDANT",
+            "cells": [
+              "90% / 100%",
+              "67 %",
+              "$15,76"
+            ]
+          },
+          {
+            "name": "GPT-5.4 Nano",
+            "badge": "PERDANT",
+            "cells": [
+              "100% / 100%",
+              "0 %",
+              "$0,33"
+            ]
+          }
+        ],
+        "caption": "Astra coûte 83× DeepSeek ; GPT-5.4 Nano chute à 0/3 en litiges"
+      }
+    },
+    {
+      "scene_id": "s04_chart",
+      "kind": "image_showcase",
+      "chapter": "SCORE VS COÛT",
+      "headline": "54,6× moins cher qu'Opus et 83× moins qu'Astra",
+      "highlight": "83×",
+      "narration": "Ce graphique montre l'écart pour mille requêtes : en haut les grands phares dépassent dix et quinze dollars, en bas les champions compacts restent sous le demi-dollar.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/01_v12_fr_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Résultats bruts vérifiés à T = 0.0 · Article 46"
+      }
+    },
+    {
+      "scene_id": "s05_cpu_pii",
+      "kind": "context",
+      "chapter": "RGPD LOCAL SANS GPU",
+      "headline": "95,3 % de détection dans 235,8 Mo à 0 $ API",
+      "highlight": "235,8 Mo",
+      "narration": "Sans carte graphique, les règles simples plafonnent à cinquante-et-un pour cent. Un réseau local léger atteint quatre-vingt-quinze virgule trois pour cent dans deux cent trente-six mégaoctets.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Or : nym-pii-q4 + règles",
+            "desc": "95,3 % F1 · 235,8 Mo RAM · 69,94 ms · 0 $ API"
+          },
+          {
+            "title": "Règles simples seules (Bronze)",
+            "desc": "51,2 % F1 seulement (34,4 % de rappel)"
+          },
+          {
+            "title": "Perdant : GLiNER PII",
+            "desc": "1 706,4 Mo RAM (7,2× trop lourd) pour 88,9 % F1"
+          }
+        ],
+        "caption": "Confidentialité RGPD complète sur petit serveur CPU"
+      }
+    },
+    {
+      "scene_id": "s06_perdants",
+      "kind": "limits",
+      "chapter": "AUTOPSIE DES PERDANTS",
+      "headline": "Pourquoi les perdants ont échoué sur le terrain",
+      "highlight": "échoué",
+      "narration": "Astra coûte quatre-vingt-trois fois DeepSeek sur des litiges, Gemini Helium coupe son JSON sous plafond strict, et les tests unitaires seuls masquent les pannes réelles.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "GPT-6.3 Astra ($15,76/1k)",
+            "desc": "83× plus cher que DeepSeek pour 67 % en litiges"
+          },
+          {
+            "title": "Gemini Helium (budget serré)",
+            "desc": "33 % en litiges : JSON coupé sous plafond strict"
+          },
+          {
+            "title": "Tests unitaires seuls",
+            "desc": "100 % vert en dev mais masquent la production réelle"
+          }
+        ],
+        "caption": "Le prix catalogue ne garantit jamais la fiabilité"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "3 RÈGLES LUNDI MATIN",
+      "headline": "Routage 90 / 10 (−95 %) + RGPD CPU + test réel",
+      "highlight": "−95 %",
+      "narration": "Appliquez le routage quatre-vingt-dix dix : routine sur petit champion, escalade rare sur grand modèle. Moins quatre-vingt-quinze pour cent de facture. Tous les tableaux sur GitHub.",
+      "source_ref": "article_46_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Palmarès complet 40 outils & tableaux sur github.com/tayier-ai",
+        "hero_stat": "−95%",
+        "hero_unit": "sur la facture IA · 95,3 % RGPD sur CPU",
+        "sig_left": "TAYIER AI · PALMARÈS 2026",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}

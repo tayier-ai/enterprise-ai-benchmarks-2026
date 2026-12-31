@@ -1,0 +1,259 @@
+{
+  "study_id": "46",
+  "format_key": "short",
+  "lang": "en",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "DeepSeek vs Claude Opus 5.6: 40 AI Tools Ranked in 4 Medals (54x Lower Cost)",
+  "subtitle": "Gold, Silver, Bronze & Losers across LLMs, CPU Privacy, Docs & QA",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/article_46_en_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+29%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/thumb_46_en_v10_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/thumb_46_en_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "DeepSeek v4.1 Flash hits 93.3% at $0.19/1k vs $10.24/1k for Claude Opus 5.6 (54.6x cheaper)",
+      "source_ref": "article_46_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "GPT-6.3 Astra costs $15.76/1k (67% on disputes) and GPT-5.4 Nano hits 0/3 on disputes",
+      "source_ref": "article_46_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "CPU-only GDPR redactor nym-pii-q4 + Regex reaches 95.3% F1 in 235.8 MB vs 1,706.4 MB for GLiNER",
+      "source_ref": "article_46_en_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "2026 ENTERPRISE AI AWARDS",
+      "headline": "40 AI tools tested: why flagships cost 54× more",
+      "highlight": "54×",
+      "narration": "After testing forty enterprise AI tools live, market flagships cost up to fifty-four times more while delivering worse reliability.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "4 Medals including Losers · Blind T = 0.0",
+        "hero_stat": "54.6×",
+        "hero_unit": "lower API cost at identical accuracy · 7× less RAM"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "HOW WE BENCHMARKED 40 TOOLS",
+      "headline": "Zero vendor marketing: 4 live enterprise tracks",
+      "highlight": "4 tracks",
+      "narration": "Zero marketing brochures copied here. Every tool ran live at zero temperature with zero mocks across tool routing, scanned invoices, disputes, and CPU-only privacy.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Business LLMs (A, B & C)",
+            "desc": "Tool routing, HD invoices, and 3 trapped disputes"
+          },
+          {
+            "title": "CPU-only GDPR privacy",
+            "desc": "4 local models across 20 multilingual privacy cases"
+          },
+          {
+            "title": "Docs, Backend & Real QA",
+            "desc": "Measured RAM, latency, and unmocked failure modes"
+          }
+        ],
+        "caption": "Ranked into Gold, Silver, Bronze, and Eliminated Losers"
+      }
+    },
+    {
+      "scene_id": "s03_table_llm",
+      "kind": "table_compare",
+      "chapter": "BUSINESS LLM MEDALS",
+      "headline": "DeepSeek v4.1 ties Opus 5.6 at 93.3% for $0.19/1k",
+      "highlight": "$0.19",
+      "narration": "DeepSeek v four point one ties Claude Opus five point six at ninety-three point three percent, costing nineteen cents per thousand versus ten dollars twenty-four.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Model",
+          "Tools/Inv",
+          "Disputes",
+          "Cost / 1k"
+        ],
+        "rows": [
+          {
+            "name": "DeepSeek v4.1 Flash",
+            "badge": "GOLD",
+            "highlight": true,
+            "cells": [
+              "80% / 100%",
+              "100%",
+              "$0.19"
+            ]
+          },
+          {
+            "name": "Gemini 3.5 Flash-Lite",
+            "badge": "GOLD MM",
+            "highlight": true,
+            "cells": [
+              "100% / 100%",
+              "67%",
+              "$0.50"
+            ]
+          },
+          {
+            "name": "Qwen4 35B-A3B",
+            "badge": "SILVER",
+            "cells": [
+              "70% / 100%",
+              "100%",
+              "$0.12"
+            ]
+          },
+          {
+            "name": "Mistral 5 Flash",
+            "badge": "EU SILVER",
+            "cells": [
+              "70-80% / 67%",
+              "100%",
+              "$0.23"
+            ]
+          },
+          {
+            "name": "Claude Opus 5.6",
+            "badge": "BRONZE",
+            "cells": [
+              "80% / 100%",
+              "100%",
+              "$10.24"
+            ]
+          },
+          {
+            "name": "GPT-6.3 Astra",
+            "badge": "LOSER",
+            "cells": [
+              "90% / 100%",
+              "67%",
+              "$15.76"
+            ]
+          },
+          {
+            "name": "GPT-5.4 Nano",
+            "badge": "LOSER",
+            "cells": [
+              "100% / 100%",
+              "0%",
+              "$0.33"
+            ]
+          }
+        ],
+        "caption": "GPT-6.3 Astra costs 83× DeepSeek; GPT-5.4 Nano hits 0/3 on disputes"
+      }
+    },
+    {
+      "scene_id": "s04_chart",
+      "kind": "image_showcase",
+      "chapter": "ACCURACY VS COST",
+      "headline": "54.6× cheaper than Opus & 83× cheaper than Astra",
+      "highlight": "83×",
+      "narration": "Per thousand requests, flagships sit at ten to nearly sixteen dollars at the top, while compact champions stay under fifty cents.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/46_tech_medals_40_tools/media/01_v12_en_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Measured field data from T = 0.0 enterprise suite"
+      }
+    },
+    {
+      "scene_id": "s05_cpu_pii",
+      "kind": "context",
+      "chapter": "CPU-ONLY PRIVACY (NO GPU)",
+      "headline": "95.3% F1 redaction in 235.8 MB RAM at $0 API",
+      "highlight": "235.8 MB",
+      "narration": "Without GPUs, simple rules alone hit fifty-one point two percent. A local quantized network reaches ninety-five point three percent in two hundred thirty-six megabytes.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Gold: nym-pii-q4 + rules",
+            "desc": "95.3% F1 · 235.8 MB RAM · 69.94 ms · $0 API"
+          },
+          {
+            "title": "Simple rules alone (Bronze)",
+            "desc": "Only 51.2% F1 (34.4% recall on names/addresses)"
+          },
+          {
+            "title": "Loser: GLiNER PII",
+            "desc": "1,706.4 MB RAM (7.2× heavier) at 88.9% F1"
+          }
+        ],
+        "caption": "Full GDPR compliance inside a tiny CPU container"
+      }
+    },
+    {
+      "scene_id": "s06_perdants",
+      "kind": "limits",
+      "chapter": "WHY THE LOSERS FAILED",
+      "headline": "Losers Autopsy: cost bloat, truncation & RAM spikes",
+      "highlight": "Losers",
+      "narration": "Astra costs eighty-three times DeepSeek while scoring lower on disputes, Helium cuts JSON under tight token caps, and GLiNER blows up small server memory.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "GPT-6.3 Astra ($15.76/1k)",
+            "desc": "83× higher bill than DeepSeek for just 67% on disputes"
+          },
+          {
+            "title": "Gemini Helium (tight cap)",
+            "desc": "33% on disputes as reasoning tokens clipped JSON"
+          },
+          {
+            "title": "Unit tests alone",
+            "desc": "100% green mocks hide real production failures"
+          }
+        ],
+        "caption": "Never confuse a high API price tag with reliability"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "3 MONDAY-MORNING RULES",
+      "headline": "90/10 routing (−95%) + CPU privacy + blind probe",
+      "highlight": "−95%",
+      "narration": "Use ninety-ten routing: keep routine work on a proven small champion and cut API bills by ninety-five percent. Full tables on GitHub.",
+      "source_ref": "article_46_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Full 40-tool ranking & failure autopsy on github.com/tayier-ai",
+        "hero_stat": "−95%",
+        "hero_unit": "monthly API spend · 95.3% CPU privacy",
+        "sig_left": "TAYIER AI · 2026 AWARDS",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}

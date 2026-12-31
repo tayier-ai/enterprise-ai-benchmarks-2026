@@ -1,0 +1,47 @@
+{
+  "fr": {
+    "title": "DeepSeek vs Claude Opus 5.6 : 40 outils IA classés en 4 médailles (54× moins cher)",
+    "description": "Palmarès 2026 sur 40 briques IA testées à T = 0.0 (11 LLM, 4 moteurs RGPD CPU sans GPU, RAG/PDF, stacks backend et QA) classées en Or, Argent, Bronze et Perdants.\n\nPoints clés vérifiés :\n1. DeepSeek v4.1 Flash (93,3 %, $0,19/1k) égale Claude Opus 5.6 ($10,24/1k) à 54,6× moins cher.\n2. GPT-6.3 Astra ($15,76/1k — 83× DeepSeek) retombe à 67 % sur les litiges ; GPT-5.4 Nano chute à 0/3 en litiges.\n3. Confidentialité RGPD sur CPU : nym-pii-q4 + Regex atteint 95,3 % F1 dans 235,8 Mo RAM à 0 $ API (vs GLiNER 1,71 Go RAM).\n4. Routage hybride 90/10 = −95 % de facture API.\n\nTableaux des 40 outils & autopsie sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/46_tech_medals_40_tools\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#IntelligenceArtificielle #DeepSeek #ClaudeOpus #RGPD #AppliedAI",
+    "tags": [
+      "DeepSeek",
+      "Claude Opus 5.6",
+      "GPT-6.3 Astra",
+      "RGPD CPU",
+      "Palmarès IA",
+      "FinOps",
+      "Tayier AI"
+    ],
+    "topic": "Palmarès 4 médailles sur 40 technologies IA (LLM, confidentialité CPU, RAG, QA)",
+    "youtube_url": "https://youtu.be/XPfqVWRkwKo",
+    "privacy": "private",
+    "thumb_9x16": "studies/46_tech_medals_40_tools/media/thumb_46_fr_v10_9x16.jpg",
+    "playlist_id": "PLG9fIUBjbBXg",
+    "playlist_title": "Shorts IA — Français",
+    "individual_github_repo": "https://github.com/tayier-ai/enterprise-ai-40-tools-awards",
+    "watch_url": "https://www.youtube.com/watch?v=XPfqVWRkwKo",
+    "video_id": "XPfqVWRkwKo",
+    "studio_url": "https://studio.youtube.com/video/XPfqVWRkwKo/edit"
+  },
+  "en": {
+    "title": "DeepSeek vs Claude Opus 5.6: 40 AI Tools Ranked in 4 Medals (54x Lower Cost)",
+    "description": "2026 enterprise AI awards across 40 tools tested live at T = 0.0 (11 LLMs, 4 CPU-only PII redaction engines, PDF/RAG stacks, backend & QA) ranked into Gold, Silver, Bronze & Losers.\n\nMeasured highlights:\n1. DeepSeek v4.1 Flash (93.3%, $0.19/1k) matches Claude Opus 5.6 ($10.24/1k) at 54.6x lower cost.\n2. GPT-6.3 Astra ($15.76/1k — 83x DeepSeek) drops to 67% on disputes; GPT-5.4 Nano hits 0/3 on trapped disputes.\n3. CPU-only GDPR privacy: nym-pii-q4 + Regex reaches 95.3% F1 in 235.8 MB RAM at $0 API cost (vs GLiNER 1.71 GB).\n4. 90/10 hybrid routing cuts monthly LLM bills by 95%.\n\nFull 40-tool ranking & failure autopsy on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/46_tech_medals_40_tools\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#DeepSeek #ClaudeOpus #AIStack #Privacy #AppliedAI",
+    "tags": [
+      "DeepSeek",
+      "Claude Opus 5.6",
+      "GPT-6.3 Astra",
+      "CPU Privacy",
+      "AI Benchmark",
+      "Tayier AI"
+    ],
+    "topic": "2026 enterprise AI stack awards across 40 tested tools",
+    "youtube_url": "https://youtu.be/kvlbRnky2js",
+    "privacy": "private",
+    "thumb_9x16": "studies/46_tech_medals_40_tools/media/thumb_46_en_v10_9x16.jpg",
+    "playlist_id": "PLVQmEg28GHuM",
+    "playlist_title": "AI Shorts — English",
+    "individual_github_repo": "https://github.com/tayier-ai/enterprise-ai-40-tools-awards",
+    "watch_url": "https://www.youtube.com/watch?v=kvlbRnky2js",
+    "video_id": "kvlbRnky2js",
+    "studio_url": "https://studio.youtube.com/video/kvlbRnky2js/edit"
+  }
+}

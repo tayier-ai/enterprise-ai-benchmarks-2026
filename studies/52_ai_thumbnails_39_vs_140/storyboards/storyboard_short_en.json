@@ -1,0 +1,223 @@
+{
+  "study_id": "52",
+  "format_key": "short",
+  "lang": "en",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "Nano Banana 2.1 ($39/1k) Beats Google's $140/1k Flagship on 9:16 Brand Fidelity",
+  "subtitle": "Strict reference logo + mascot + accented typography benchmark",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/52_ai_thumbnails_39_vs_140/article_52_en_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+26%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/52_ai_thumbnails_39_vs_140/media/thumb_52_en_v10_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/52_ai_thumbnails_39_vs_140/media/thumb_52_en_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "Nano Banana 2.1 scores 9.5/10 at $39.36/1,000 in 8.7s vs $140.30/1k for Gemini 3 Pro",
+      "source_ref": "article_52_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "GPT-5.4 Image-2 scores 9.8/10 but costs $139.73/1k and takes 68.7s",
+      "source_ref": "article_52_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "Across 491 OpenRouter models, only 10 real image models exist (100% US vendors)",
+      "source_ref": "article_52_en_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "ENTERPRISE 9:16 VISUALS",
+      "headline": "A $39/1k small model just beat a $140/1k flagship from its own vendor",
+      "highlight": "$39/1k",
+      "narration": "Paying three point six times more does not buy brand accuracy. A thirty-nine-dollar small model just beat its own vendor's flagship on strict brand rules.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Live Muse 48 reference challenge · 9:16",
+        "hero_stat": "3.5×",
+        "hero_unit": "cheaper · 7.9× faster than GPT-5.4"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "THE REAL ENTERPRISE TEST",
+      "headline": "3 strict brand constraints from one reference image",
+      "highlight": "3 rules",
+      "narration": "In enterprise marketing, models must satisfy three constraints at once in vertical format: exact blue logo, consistent mascot, and typo-free accented French copy.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "1. Exact brand logo",
+            "desc": "Original blue icon & typography preserved"
+          },
+          {
+            "title": "2. Consistent mascot",
+            "desc": "Exact beige plush character without drifting"
+          },
+          {
+            "title": "3. Typo-free French copy",
+            "desc": "Clean accented 9:16 rendering at scale"
+          }
+        ],
+        "caption": "4 small models screened ($0.178), top 2 vs 2 flagships ($0.354)"
+      }
+    },
+    {
+      "scene_id": "s03_board",
+      "kind": "image_showcase",
+      "chapter": "SIDE-BY-SIDE PROOF BOARD",
+      "headline": "See the visual gap: blue logo & mascot color",
+      "highlight": "visual gap",
+      "narration": "Look side by side. At one hundred forty dollars per thousand, Gemini three Pro dropped the blue logo and turned our plush purple. Nano Banana kept every detail.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/52_ai_thumbnails_39_vs_140/media/compare_muse48_4models_9x16.jpg",
+            "label": ""
+          }
+        ],
+        "caption": "Flash-Lite · Nano Banana 2.1 · GPT-5.4 · Gemini 3 Pro"
+      }
+    },
+    {
+      "scene_id": "s04_table",
+      "kind": "table_compare",
+      "chapter": "SCORES, LATENCY & COST",
+      "headline": "Nano Banana 2.1: 9.5/10 in 8.7s for $39.36 per 1,000",
+      "highlight": "9.5/10",
+      "narration": "GPT five point four hits nine point eight, yet takes sixty-eight point seven seconds. Nano Banana hits nine point five in under nine seconds.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Model",
+          "Score",
+          "Latency",
+          "Cost / 1k"
+        ],
+        "rows": [
+          {
+            "name": "GPT-5.4 Image-2",
+            "badge": "Flagship",
+            "cells": [
+              "9.8 / 10",
+              "68.7 s",
+              "$139.73"
+            ]
+          },
+          {
+            "name": "Nano Banana 2.1",
+            "badge": "ROI Winner",
+            "highlight": true,
+            "cells": [
+              "9.5 / 10",
+              "8.7 s",
+              "$39.36"
+            ]
+          },
+          {
+            "name": "Gemini 3 Pro Image",
+            "badge": "Flagship",
+            "cells": [
+              "8.5 / 10",
+              "18.4 s",
+              "$140.30"
+            ]
+          },
+          {
+            "name": "Gemini 3.1 Flash-Lite",
+            "badge": "Small",
+            "cells": [
+              "8.0 / 10",
+              "6.0 s",
+              "$34.48"
+            ]
+          }
+        ],
+        "caption": "Flash-Lite ($34.48) swapped the mascot for a robot"
+      }
+    },
+    {
+      "scene_id": "s05_chart",
+      "kind": "image_showcase",
+      "chapter": "BRAND FIDELITY VS COST",
+      "headline": "3.5× cheaper and 7.9× faster in production",
+      "highlight": "7.9×",
+      "narration": "At thirty-nine dollars thirty-six per thousand, each compliant visual costs under four cents while generating nearly eight times faster.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/52_ai_thumbnails_39_vs_140/media/01_v12_en_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "About $19/1,000 in :batch mode on Nano Banana 2.1"
+      }
+    },
+    {
+      "scene_id": "s06_ecosysteme",
+      "kind": "limits",
+      "chapter": "ECOSYSTEM BLIND SPOT",
+      "headline": "Across 491 models: only 10 image generators (100% US)",
+      "highlight": "100% US",
+      "narration": "Across four hundred ninety-one OpenRouter models, only ten generate real images, one hundred percent US vendors, with zero European or Chinese models yet.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Only 10 / 491 image models",
+            "desc": "Google & OpenAI only on OpenRouter today"
+          },
+          {
+            "title": "0 EU or Chinese models",
+            "desc": "Zero FLUX.2, Seedream, or Qwen-Image exposed there"
+          },
+          {
+            "title": "GPT-5.4 speed bottleneck",
+            "desc": "68.7s per image slows high-volume runs"
+          }
+        ],
+        "caption": "Add fal.ai or Replicate for multi-region diversity"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "MONDAY-MORNING RULE",
+      "headline": "90% on Nano Banana 2.1 · 10% on GPT-5.4 hero shots",
+      "highlight": "90%",
+      "narration": "Route ninety percent of creatives to Nano Banana two point one, and keep GPT five point four for hero shots. Full board on GitHub.",
+      "source_ref": "article_52_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Comparison board & full telemetry on github.com/tayier-ai",
+        "hero_stat": "9.5/10",
+        "hero_unit": "at $39.36/1k · Logo & copy intact",
+        "sig_left": "TAYIER AI · IMAGE BENCHMARK",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}

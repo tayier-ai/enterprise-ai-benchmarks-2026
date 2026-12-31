@@ -1,0 +1,72 @@
+[
+  {
+    "label": "Gemini 3.5 Flash-Lite",
+    "region": "US",
+    "total_10": 9.83,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 3.0,
+    "cost_usd": 0.000335,
+    "lat_s": 1.458
+  },
+  {
+    "label": "Gemma 4 31B",
+    "region": "OW",
+    "total_10": 9.81,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 3.0,
+    "cost_usd": 0.000444,
+    "lat_s": 1.619
+  },
+  {
+    "label": "GPT-5.4 Nano",
+    "region": "US",
+    "total_10": 9.65,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 3.0,
+    "cost_usd": 0.001041,
+    "lat_s": 2.702
+  },
+  {
+    "label": "Mistral 5 Nano",
+    "region": "UE",
+    "total_10": 6.61,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 0.0,
+    "cost_usd": 0.00033,
+    "lat_s": 3.748
+  },
+  {
+    "label": "DeepSeek V4.1 Flash",
+    "region": "CN",
+    "total_10": 6.59,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 0.0,
+    "cost_usd": 0.000801,
+    "lat_s": 3.521
+  },
+  {
+    "label": "Claude Haiku 5.5",
+    "region": "US",
+    "total_10": 6.52,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 0.0,
+    "cost_usd": 0.00096,
+    "lat_s": 4.094
+  },
+  {
+    "label": "Qwen4 35B-A3B",
+    "region": "CN",
+    "total_10": 6.45,
+    "n1": 3.0,
+    "n2": 3.0,
+    "n3": 0.0,
+    "cost_usd": 0.000581,
+    "lat_s": 5.111
+  }
+]

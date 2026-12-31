@@ -1,0 +1,63 @@
+{
+  "schema_version": "study_dataset_v1",
+  "study_id": "51_BENCHMARK_DETACHEMENT_MCP19_GRANDS_VS_PETITS",
+  "date": "2026-12-29",
+  "temperature": 0.0,
+  "total_bench_cost_usd": 1.970398,
+  "source_raw_json": "articles/51_BENCHMARK_DETACHEMENT_MCP19_GRANDS_VS_PETITS/data/bench_mcp19_4models_raw_v1.json",
+  "tasks": ["audit_48", "duel_47"],
+  "models": [
+    {
+      "name": "GPT-6.3 Astra",
+      "id": "openai/gpt-6.3-astra",
+      "tier": "Grand",
+      "origin": "US",
+      "score_raw": 8,
+      "max_score": 8,
+      "tasks_passed": 2,
+      "avg_latency_s": 64.14,
+      "cost_2_runs_usd": 0.586085,
+      "cost_per_1k_videos_usd": 293.04,
+      "notes": "Vainqueur des 2 grands modeles : 8/8, 2x plus rapide et 2.3x moins cher qu'Opus 5.6."
+    },
+    {
+      "name": "Claude Opus 5.6",
+      "id": "anthropic/claude-opus-5.6",
+      "tier": "Grand",
+      "origin": "US",
+      "score_raw": 7,
+      "max_score": 8,
+      "tasks_passed": 1,
+      "avg_latency_s": 118.13,
+      "cost_2_runs_usd": 1.369024,
+      "cost_per_1k_videos_usd": 684.51,
+      "notes": "Echec cliche sur duel_47 (bug scatter_compare avant correctif 6127c5c)."
+    },
+    {
+      "name": "Qwen4 35B-A3B",
+      "id": "qwen/qwen4-35b-a3b",
+      "tier": "Petit",
+      "origin": "CN",
+      "score_raw": 8,
+      "max_score": 8,
+      "tasks_passed": 2,
+      "avg_latency_s": 28.69,
+      "cost_2_runs_usd": 0.00494,
+      "cost_per_1k_videos_usd": 2.47,
+      "notes": "4/4 reel sur Audit 48 ($1.87/1k = 282x moins cher qu'Opus) ; placeholders laisses sur duel_47 (desormais bloques par PLACEHOLDER_NOT_REPLACED 9944a7e)."
+    },
+    {
+      "name": "Gemma 4 31B",
+      "id": "google/gemma-4-31b-it",
+      "tier": "Petit",
+      "origin": "US",
+      "score_raw": 5,
+      "max_score": 8,
+      "tasks_passed": 0,
+      "avg_latency_s": 15.62,
+      "cost_2_runs_usd": 0.010349,
+      "cost_per_1k_videos_usd": 5.17,
+      "notes": "Plus rapide (15.6s) ; 100% PASS en runs detaches dedies (Audit 48 $0.00711, Duel 47 $0.00388)."
+    }
+  ]
+}

@@ -1,0 +1,224 @@
+{
+  "study_id": "51",
+  "format_key": "short",
+  "lang": "fr",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "Claude Opus 5.6 vs Qwen4 hors IDE : 277× moins cher et 3 bugs cachés exposés",
+  "subtitle": "Test à l'aveugle sans historique sur 112 outils · T=0.0",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/article_51_fr_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+22%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/thumb_51_fr_v10_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/thumb_51_fr_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "Qwen4 35B-A3B coûte 2,47 $/1k contre 684,51 $/1k pour Claude Opus 5.6 (277× moins cher)",
+      "source_ref": "article_51_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "GPT-6.3 Astra atteint 8/8 en 64,1 s à 293,04 $/1k ; Gemma 4 31B atteint 15,6 s",
+      "source_ref": "article_51_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "3 bugs cachés découverts hors IDE et corrigés par code déterministe",
+      "source_ref": "article_51_fr_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "PRODUCTION IA HORS IDE",
+      "headline": "Parfait en démo, mais 277× trop cher en production ?",
+      "highlight": "277×",
+      "narration": "Votre outil IA semble parfait dans votre environnement de code, puis déraille seul en production. Un petit modèle a exposé trois bugs cachés pour deux dollars quarante-sept les mille.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Test à l'aveugle sans historique · 112 outils",
+        "hero_stat": "277×",
+        "hero_unit": "moins cher · 3 bugs silencieux exposés"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "COMMENT NOUS AVONS TESTÉ",
+      "headline": "Mémoire à zéro sur 112 outils et 2 tâches réelles",
+      "highlight": "112 outils",
+      "narration": "Dans l'éditeur, les grands modèles masquent tout grâce à l'historique. En production via API, zéro mémoire : on a testé quatre modèles à l'aveugle sur deux tâches complètes.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Condition production réelle",
+            "desc": "Zéro historique de discussion, zéro aide humaine"
+          },
+          {
+            "title": "2 tâches vidéo complètes",
+            "desc": "Miniature, storyboard, validation stricte et clichés"
+          },
+          {
+            "title": "Panel de 4 modèles",
+            "desc": "GPT-6.3 Astra, Opus 5.6, Qwen4 35B-A3B et Gemma 4 31B"
+          }
+        ],
+        "caption": "Coût total du banc terrain : 1,97 $"
+      }
+    },
+    {
+      "scene_id": "s03_tableau",
+      "kind": "table_compare",
+      "chapter": "RÉSULTATS SUR 4 MODÈLES",
+      "headline": "GPT-6.3 Astra bat Opus 5.6 · Qwen4 égale à $1,87/1k",
+      "highlight": "$1,87/1k",
+      "narration": "GPT six trois Astra obtient huit sur huit et bat Claude Opus cinq six. Sur une tâche cadrée, Qwen4 égale les géants à un dollar quatre-vingt-sept les mille.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Modèle",
+          "Score",
+          "Latence",
+          "Coût / 1k"
+        ],
+        "rows": [
+          {
+            "name": "GPT-6.3 Astra",
+            "badge": "Grand",
+            "highlight": true,
+            "cells": [
+              "8 / 8",
+              "64,1 s",
+              "293,04 $"
+            ]
+          },
+          {
+            "name": "Claude Opus 5.6",
+            "badge": "Grand",
+            "cells": [
+              "7 / 8",
+              "118,1 s",
+              "684,51 $"
+            ]
+          },
+          {
+            "name": "Qwen4 35B-A3B",
+            "badge": "Petit",
+            "highlight": true,
+            "cells": [
+              "8/8* (4/4)",
+              "28,7 s",
+              "2,47 $"
+            ]
+          },
+          {
+            "name": "Gemma 4 31B",
+            "badge": "Petit",
+            "cells": [
+              "5/8 (8/8 dédié)",
+              "15,6 s",
+              "5,17 $"
+            ]
+          }
+        ],
+        "caption": "Tâche 1 cadrée : Qwen4 à 1,87 $/1k = 282× moins cher qu'Opus"
+      }
+    },
+    {
+      "scene_id": "s04_chart_cost",
+      "kind": "image_showcase",
+      "chapter": "SCORE VS COÛT RÉEL",
+      "headline": "2,47 $ contre 684,51 $ pour mille exécutions",
+      "highlight": "684,51 $",
+      "narration": "Entre Opus à six cent quatre-vingt-cinq dollars et Qwen4 à deux dollars quarante-sept, la facture est divisée par deux cent soixante-dix-sept.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/01_v12_fr_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Échelle logarithmique vérifiée · T = 0.0 hors IDE"
+      }
+    },
+    {
+      "scene_id": "s05_chart_speed",
+      "kind": "image_showcase",
+      "chapter": "VITESSE D'EXÉCUTION",
+      "headline": "Gemma 4 31B tourne en 15,6 s (7,6× plus vite)",
+      "highlight": "15,6 s",
+      "narration": "Côté vitesse, Gemma quatre finit en quinze virgule six secondes, sept virgule six fois plus vite qu'Opus et ses cent dix-huit secondes.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/02_latence_moyenne_fr_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Gemma 4 atteint 100 % PASS avec contrats explicites"
+      }
+    },
+    {
+      "scene_id": "s06_bugs",
+      "kind": "limits",
+      "chapter": "CE QUE LE TEST A RÉVÉLÉ",
+      "headline": "3 bugs cachés de notre serveur démasqués",
+      "highlight": "3 bugs",
+      "narration": "Ces petits modèles ont révélé trois failles invisibles : un plantage sur champ optionnel manquant, des exemples non remplis validés à tort, et un filtre trop strict.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "1. Crash JS silencieux",
+            "desc": "Champ optionnel manquant corrigé côté serveur"
+          },
+          {
+            "title": "2. Faux positif validation",
+            "desc": "Blocage déterministe si un exemple reste vide"
+          },
+          {
+            "title": "3. Filtre trop strict",
+            "desc": "Expression resserrée + tests unitaires"
+          }
+        ],
+        "caption": "Tous trois invisibles dans l'IDE avec mémoire"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "RÈGLE POUR VOTRE ENTREPRISE",
+      "headline": "Crash-testez au petit modèle avant de payer 277×",
+      "highlight": "277×",
+      "narration": "Crash-testez vos outils avec un petit modèle. Réparez les contrats avant de payer deux cent soixante-dix-sept fois plus cher. Étude complète sur GitHub.",
+      "source_ref": "article_51_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Audit complet & autopsie sur github.com/tayier-ai",
+        "hero_stat": "277×",
+        "hero_unit": "moins cher · 3 bugs critiques corrigés",
+        "sig_left": "TAYIER AI · BENCHMARK HORS IDE",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}

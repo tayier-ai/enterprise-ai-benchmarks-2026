@@ -73,24 +73,16 @@ We pitted the **3 December 2026 Frontier Flagships** (**Claude Opus 5.6**, **GPT
 
 ---
 
-## Visual Benchmark Index / Galerie des 7 Études Phares
+## Visual Benchmark Index / Galerie des 6 Études Phares
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="studies/48_audit_muse_500m_tokens/README.md"><img src="studies/48_audit_muse_500m_tokens/media/thumb_48_en_v9_unique.jpg" alt="Study 48 — Meta Muse 500M Tokens in 5 Days" width="100%"/></a>
-<h3>48 · Meta Muse: 500M Tokens in 5 Days (Field Audit)</h3>
-<p><b>−84% memory</b> (1.49M ➔ 232k chars), <b>−99% logs</b>, <b>15/60 wrong contacts</b> caught from summaries, plus <b>3 copy-paste prompts</b>.</p>
-<p><a href="studies/48_audit_muse_500m_tokens/article_48_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/48_audit_muse_500m_tokens/article_48_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://github.com/tayier-ai/audit-muse"><b>📦 Standalone Repo</b></a></p>
-</td>
-<td width="50%" valign="top">
 <a href="studies/06_flagships_vs_small/article_en.md"><img src="studies/06_flagships_vs_small/media/02_ou_payer_grand_modele_matrice_v1.png" alt="Study 06 — Dec 2026 Flagships vs Small Champions" width="100%"/></a>
 <h3>06 · Dec 2026 Flagships vs. 8 Small Champions</h3>
 <p><code>DeepSeek v4.1 Flash</code> (<b>93.3%</b>, <b>$0.19/1k</b>) matches <code>Claude Opus 5.6</code> at <b>~54× lower cost</b>, while <code>GPT-5.4 Nano</code> drops to <b>0/3</b> on complex disputes.</p>
-<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 FR</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 EN</b></a> · <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ YT EN</b></a></p>
+<p><a href="studies/06_flagships_vs_small/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/06_flagships_vs_small/article_en.md"><b>🇬🇧 Read (EN)</b></a> · <a href="https://www.youtube.com/watch?v=7y1Zi5QWHkI"><b>▶️ YT FR</b></a> · <a href="https://www.youtube.com/watch?v=mvf3wgsxrHk"><b>▶️ YT EN</b></a></p>
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 <a href="studies/01_big_vs_small/article_en.md"><img src="studies/01_big_vs_small/media/01_grands_vs_petits_entreprise_v1.png" alt="Study 01 — Big vs Small Models" width="100%"/></a>
 <h3>01 · Big vs. Small Models in Enterprise Work</h3>
@@ -124,6 +116,53 @@ We pitted the **3 December 2026 Frontier Flagships** (**Claude Opus 5.6**, **GPT
 <h3>05 · Progressive Detachment: Out of the IDE</h3>
 <p>Why green IDE tests prove nothing — and the 4-step ladder (IDE ➔ Blind Small Model ➔ Win/Linux CI ➔ Isolated Container).</p>
 <p><a href="studies/05_progressive_detachment/article_fr.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/05_progressive_detachment/article_en.md"><b>🇬🇧 Read (EN)</b></a></p>
+</td>
+</tr>
+</table>
+
+---
+
+## New Field Audits & Benchmarks (Studies 46–52)
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="studies/48_audit_muse_500m_tokens/article_48_en_v1.md"><img src="studies/48_audit_muse_500m_tokens/media/thumb_48_en_devto_1000x420.jpg" alt="Study 48 — Muse 500M Tokens Audit" width="100%"/></a>
+<h3>48 · Meta Muse: 500M Tokens Burned in 5 Days</h3>
+<p>File-by-file audit: <b>−84% memory overhead</b>, <b>−99% log volume</b>, <b>25% summary corruption</b> caught line-by-line + 3 tested governance prompts.</p>
+<p><a href="studies/48_audit_muse_500m_tokens/article_48_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/48_audit_muse_500m_tokens/article_48_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="studies/48_audit_muse_500m_tokens/kits_publication/02_linkedin/post_linkedin_48_en_v2.md"><b>💼 LinkedIn Kit</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="studies/51_detached_mcp_277x_cost/article_51_en_v1.md"><img src="studies/51_detached_mcp_277x_cost/media/thumb_51_en_devto_1000x420.png" alt="Study 51 — Detached MCP 277x Cost" width="100%"/></a>
+<h3>51 · Detached Outside IDE: $2.47/1k vs $685/1k</h3>
+<p>Blind <code>T=0.0</code> test across 112 tools: <code>Qwen4 35B-A3B</code> hits <b>4/4 PASS</b> at <b>$1.87/1k</b> (282× cheaper than Opus 5.6) & exposes 3 silent bugs.</p>
+<p><a href="studies/51_detached_mcp_277x_cost/article_51_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/51_detached_mcp_277x_cost/article_51_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="studies/51_detached_mcp_277x_cost/kits_publication/02_linkedin/post_linkedin_51_en_v1.md"><b>💼 LinkedIn Kit</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="studies/52_ai_thumbnails_39_vs_140/article_52_en_v1.md"><img src="studies/52_ai_thumbnails_39_vs_140/media/thumb_52_en_devto_1000x420.png" alt="Study 52 — 9:16 AI Thumbnails" width="100%"/></a>
+<h3>52 · 9:16 Brand Visuals: $39/1k Beats $140/1k Flagship</h3>
+<p>Strict logo + mascot + French copy challenge: <code>Nano Banana 2.1</code> (<b>9.5/10</b>, <b>8.7s</b>, <b>$39.36/1k</b>) beats Gemini 3 Pro (8.5/10, $140.30/1k).</p>
+<p><a href="studies/52_ai_thumbnails_39_vs_140/article_52_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/52_ai_thumbnails_39_vs_140/article_52_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="studies/52_ai_thumbnails_39_vs_140/kits_publication/02_linkedin/post_linkedin_52_en_v1.md"><b>💼 LinkedIn Kit</b></a></p>
+</td>
+<td width="50%" valign="top">
+<a href="studies/49_ai_qa_tester_00034_vs_500eur/article_49_en_v1.md"><img src="studies/49_ai_qa_tester_00034_vs_500eur/media/thumb_49_en_devto_1000x420.png" alt="Study 49 — Automated QA at $0.00034" width="100%"/></a>
+<h3>49 · €500/Day QA Tester vs $0.00034 Small LLM</h3>
+<p>7 small models tested across 3 levels on broken vs fixed builds: <code>Gemini 3.5 Flash-Lite</code> (9.83/10) & <code>Gemma 4 31B</code> (9.81/10) win 9/9; 900-token cap trap exposed.</p>
+<p><a href="studies/49_ai_qa_tester_00034_vs_500eur/article_49_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/49_ai_qa_tester_00034_vs_500eur/article_49_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/02_linkedin/post_linkedin_49_en_v1.md"><b>💼 LinkedIn Kit</b></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="studies/46_tech_medals_40_tools/article_46_en_v1.md"><img src="studies/46_tech_medals_40_tools/media/thumb_46_en_devto_1000x420.png" alt="Study 46 — 40 Tools 4 Medals" width="100%"/></a>
+<h3>46 · 4-Medal AI Awards Across 40 Tested Tools</h3>
+<p><code>DeepSeek v4.1 Flash</code> (<b>$0.19/1k</b>) ties <code>Opus 5.6</code> at <b>54.6× lower cost</b>; CPU GDPR neural redactor <code>nym-pii-q4</code> hits <b>95.3% F1</b> in 236 MB RAM.</p>
+<p><a href="studies/46_tech_medals_40_tools/article_46_fr_v1.md"><b>🇫🇷 Lire (FR)</b></a> · <a href="studies/46_tech_medals_40_tools/article_46_en_v1.md"><b>🇬🇧 Read (EN)</b></a> · <a href="studies/46_tech_medals_40_tools/kits_publication/02_linkedin/post_linkedin_46_en_v1.md"><b>💼 LinkedIn Kit</b></a></p>
+</td>
+<td width="50%" valign="top">
+<h3>🤖 External Publishing Agent Index</h3>
+<p>Automated multi-channel publishing manifest (LinkedIn Post + Video, GitHub, DEV.to, LinkedIn Article, YouTube metadata) in <a href="INDEX_PUBLICATION_AGENT.md"><b>INDEX_PUBLICATION_AGENT.md</b></a> & <a href="INDEX_PUBLICATION_AGENT.json"><b>JSON</b></a>.</p>
 </td>
 </tr>
 </table>

@@ -1,0 +1,50 @@
+{
+  "fr": {
+    "title": "Claude Opus 5.6 vs Qwen4 hors IDE : 277× moins cher et 3 bugs cachés exposés",
+    "description": "Pourquoi vos tests IA dans l'IDE vous trompent : benchmark hors IDE à T = 0.0 sur 112 outils (GPT-6.3 Astra vs Claude Opus 5.6 vs Qwen4 vs Gemma 4).\n\nCe que le détachement réel a révélé :\n1. Protocole aveugle sans historique de session sur 2 tâches métier complètes (coût total : 1,97 $).\n2. GPT-6.3 Astra (8/8, 64,1 s, 293 $/1k) bat Claude Opus 5.6 (7/8, 118,1 s, 685 $/1k).\n3. Sur une tâche bien cadrée, Qwen4 35B-A3B égale les grands phares pour 1,87 $/1k (282× moins cher qu'Opus ; 277× en moyenne globale). Gemma 4 31B atteint 15,6 s.\n4. Les petits modèles ont exposé 3 bugs silencieux du serveur qu'aucun modèle phare dans l'IDE n'avait signalés.\n\nÉtude complète, graphiques & autopsie des 3 bugs sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/51_detached_mcp_277x_cost\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#MCP #AgentsIA #ClaudeOpus #Qwen4 #AppliedAI",
+    "tags": [
+      "MCP",
+      "Claude Opus 5.6",
+      "GPT-6.3 Astra",
+      "Qwen4",
+      "Gemma 4",
+      "Benchmark IA",
+      "FinOps",
+      "Tayier AI"
+    ],
+    "topic": "Test de détachement hors IDE des serveurs MCP et réduction de coût 277x",
+    "youtube_url": "https://youtu.be/B-1Gdzb9Ro4",
+    "privacy": "private",
+    "thumb_9x16": "studies/51_detached_mcp_277x_cost/media/thumb_51_fr_v10_9x16.jpg",
+    "playlist_id": "PLG9fIUBjbBXg",
+    "playlist_title": "Shorts IA — Français",
+    "individual_github_repo": "https://github.com/tayier-ai/detached-mcp-benchmark",
+    "watch_url": "https://www.youtube.com/watch?v=B-1Gdzb9Ro4",
+    "video_id": "B-1Gdzb9Ro4",
+    "studio_url": "https://studio.youtube.com/video/B-1Gdzb9Ro4/edit"
+  },
+  "en": {
+    "title": "Claude Opus 5.6 vs Qwen4 Detached: 277x Cheaper & 3 Hidden Bugs Exposed",
+    "description": "Why green IDE tests lie in production: blind zero-memory benchmark across 112 tools (GPT-6.3 Astra vs Claude Opus 5.6 vs Qwen4 35B-A3B vs Gemma 4 31B).\n\nKey field findings at T = 0.0:\n1. GPT-6.3 Astra (8/8, 64.1s, $293.04/1k) beats Claude Opus 5.6 (7/8, 118.1s, $684.51/1k).\n2. On a clearly scoped workflow, Qwen4 35B-A3B matches flagships at $1.87/1k (282x cheaper than Opus; 277x overall at $2.47/1k).\n3. Gemma 4 31B runs in 15.6s (7.6x faster than Opus).\n4. Small models exposed 3 silent server & validator bugs hidden inside IDE sessions.\n\nFull benchmark, raw JSON telemetry & bug autopsy on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/51_detached_mcp_277x_cost\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#MCP #AIAgents #ClaudeOpus #Qwen4 #CTO",
+    "tags": [
+      "MCP",
+      "Claude Opus 5.6",
+      "GPT-6.3 Astra",
+      "Qwen4",
+      "Gemma 4",
+      "AI Agents",
+      "LLM Benchmark",
+      "Tayier AI"
+    ],
+    "topic": "Blind outside-IDE MCP tool server reliability and cost optimization",
+    "youtube_url": "https://youtu.be/z_8Sk6rA16s",
+    "privacy": "private",
+    "thumb_9x16": "studies/51_detached_mcp_277x_cost/media/thumb_51_en_v10_9x16.jpg",
+    "playlist_id": "PLVQmEg28GHuM",
+    "playlist_title": "AI Shorts — English",
+    "individual_github_repo": "https://github.com/tayier-ai/detached-mcp-benchmark",
+    "watch_url": "https://www.youtube.com/watch?v=z_8Sk6rA16s",
+    "video_id": "z_8Sk6rA16s",
+    "studio_url": "https://studio.youtube.com/video/z_8Sk6rA16s/edit"
+  }
+}

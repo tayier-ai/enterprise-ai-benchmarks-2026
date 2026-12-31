@@ -1,0 +1,47 @@
+{
+  "fr": {
+    "title": "Nano Banana 2.1 ($39/1k) vs GPT-5.4 & Gemini 3 Pro ($140/1k) : miniatures 9:16",
+    "description": "Benchmark d'images 9:16 en conditions réelles d'entreprise : qui respecte un logo officiel, une mascotte et du texte français sans faute ?\n\nRésultats face à face sur le challenge Muse 48 :\n1. GPT-5.4 Image-2 (Grand) : 9,8/10 mais 139,73 $/1k et 68,7 s par image.\n2. Nano Banana 2.1 (Petit) : 9,5/10, logo bleu exact, mascotte intacte, zéro faute FR en 8,7 s pour 39,36 $/1k (3,5× moins cher, 7,9× plus rapide).\n3. Gemini 3 Pro Image (Grand, 140,30 $/1k) : 8,5/10, perd le bleu du logo et change la couleur de la peluche.\n4. Audit OpenRouter : sur 491 modèles, seuls 10 génèrent des images (100 % US, 0 % UE/Chine).\n\nPlanche comparative & résultats complets sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/52_ai_thumbnails_39_vs_140\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#IA #Design #Ecommerce #ImageAI #Marketing",
+    "tags": [
+      "Nano Banana 2.1",
+      "GPT-5.4 Image-2",
+      "Gemini 3 Pro",
+      "Miniatures IA",
+      "Design",
+      "Ecommerce",
+      "Tayier AI"
+    ],
+    "topic": "Comparatif modèles d'images IA pour fidélité logo, mascotte et typographie FR",
+    "youtube_url": "https://youtu.be/bMR3Dr0AZBo",
+    "privacy": "private",
+    "thumb_9x16": "studies/52_ai_thumbnails_39_vs_140/media/thumb_52_fr_v10_9x16.jpg",
+    "playlist_id": "PLG9fIUBjbBXg",
+    "playlist_title": "Shorts IA — Français",
+    "individual_github_repo": "https://github.com/tayier-ai/ai-9x16-thumbnail-benchmark",
+    "watch_url": "https://www.youtube.com/watch?v=bMR3Dr0AZBo",
+    "video_id": "bMR3Dr0AZBo",
+    "studio_url": "https://studio.youtube.com/video/bMR3Dr0AZBo/edit"
+  },
+  "en": {
+    "title": "Nano Banana 2.1 ($39/1k) Beats Google's $140/1k Flagship on 9:16 Brand Fidelity",
+    "description": "Enterprise 9:16 brand-consistency benchmark: preserving an exact official logo, a brand mascot, and typo-free accented copy from a reference image.\n\nHead-to-head results on the Muse 48 test:\n1. GPT-5.4 Image-2 (Flagship): 9.8/10 visual detail, yet $139.73/1k and 68.7 seconds per thumbnail.\n2. Nano Banana 2.1 (Small ROI Winner): 9.5/10 — exact blue logo, faithful mascot, zero typos in 8.7s at $39.36/1k (3.5x cheaper, 7.9x faster).\n3. Gemini 3 Pro Image (Flagship, $140.30/1k): 8.5/10 — dropped logo color and shifted mascot color.\n4. OpenRouter audit (491 models): only 10 real image models available, 100% US vendors.\n\nComparison board & full telemetry on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/52_ai_thumbnails_39_vs_140\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AI #Design #Ecommerce #ImageGeneration #AppliedAI",
+    "tags": [
+      "Nano Banana 2.1",
+      "GPT-5.4 Image-2",
+      "Gemini 3 Pro",
+      "AI Thumbnails",
+      "Brand Fidelity",
+      "Tayier AI"
+    ],
+    "topic": "Enterprise AI image model ROI, speed, and brand fidelity benchmark",
+    "youtube_url": "https://youtu.be/bKAz-NppGBA",
+    "privacy": "private",
+    "thumb_9x16": "studies/52_ai_thumbnails_39_vs_140/media/thumb_52_en_v10_9x16.jpg",
+    "playlist_id": "PLVQmEg28GHuM",
+    "playlist_title": "AI Shorts — English",
+    "individual_github_repo": "https://github.com/tayier-ai/ai-9x16-thumbnail-benchmark",
+    "watch_url": "https://www.youtube.com/watch?v=bKAz-NppGBA",
+    "video_id": "bKAz-NppGBA",
+    "studio_url": "https://studio.youtube.com/video/bKAz-NppGBA/edit"
+  }
+}

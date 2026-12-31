@@ -1,0 +1,379 @@
+{
+  "hub_repo": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026",
+  "brand": "Tayier AI",
+  "website": "https://tayier-ia.fr",
+  "youtube_channel": "https://www.youtube.com/@tayier-ai",
+  "devto_profile": "https://dev.to/tayier-ai",
+  "contact": "tayier@tayier-ia.fr",
+  "publication_cadence_rule": "Hub & Spoke (Priority: LinkedIn Post + Video -> GitHub -> DEV.to -> Day-3 LinkedIn Article -> YouTube Short). Never dump multiple Shorts in one day; max 1-2 days spacing for algorithm reach.",
+  "studies": [
+    {
+      "priority": 1,
+      "study_id": "48",
+      "slug": "48_audit_muse_500m_tokens",
+      "github_folder_url": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/48_audit_muse_500m_tokens",
+      "topic": "AI Agent Cost Governance & Context Engineering",
+      "publish_sequence_recommended": [
+        "1. LinkedIn Short Post (attach video + 1st comment GitHub/DEVto/YouTube)",
+        "2. GitHub Public study folder + charts + datasets (already hosted here)",
+        "3. DEV.to canonical mirror (canonical_url: https://tayier-ia.fr)",
+        "4. Day-3 LinkedIn Native Article + 1200x627 cover",
+        "5. YouTube Short (private -> public after thumbnail check in mobile studio)"
+      ],
+      "files_in_hub": {
+        "article_fr": "studies/48_audit_muse_500m_tokens/article_48_fr_v1.md",
+        "article_en": "studies/48_audit_muse_500m_tokens/article_48_en_v1.md",
+        "devto_fr": "studies/48_audit_muse_500m_tokens/kits_publication/01_devto/devto_article_48_fr_v2.md",
+        "devto_en": "studies/48_audit_muse_500m_tokens/kits_publication/01_devto/devto_article_48_en_v2.md",
+        "linkedin_post_fr": "studies/48_audit_muse_500m_tokens/kits_publication/02_linkedin/post_linkedin_48_fr_v2.md",
+        "linkedin_post_en": "studies/48_audit_muse_500m_tokens/kits_publication/02_linkedin/post_linkedin_48_en_v2.md",
+        "linkedin_article_fr": "studies/48_audit_muse_500m_tokens/kits_publication/02_linkedin/article_linkedin_48_fr_v1.md",
+        "linkedin_article_en": "studies/48_audit_muse_500m_tokens/kits_publication/02_linkedin/article_linkedin_48_en_v1.md",
+        "youtube_metadata": "studies/48_audit_muse_500m_tokens/kits_publication/youtube/youtube_metadata_fr_en.json"
+      },
+      "youtube": {
+        "fr": {
+          "title": "Meta Muse brûle 500M de tokens en 5 jours : audit complet et méthode (−84 % mémoire)",
+          "description": "Audit terrain de l'agent IA Muse (Meta) : 500 millions de tokens épuisés en 5 jours, −84 % de mémoire et 25 % de contacts corrompus par les résumés.\n\nCe que cette vidéo prouve en 59 secondes :\n1. On ne paie pas les réponses d'un agent, on paie ce qu'il relit chaque nuit.\n2. Compression vérifiée : mémoire globale réduite de 1 489 670 à 232 584 caractères (−84 %) et journaux réduits de 99 %.\n3. Risque caché : 15 numéros faux inventés sur 60 contacts (25 %) lors d'une synthèse.\n4. Solution gratuite : Double mémoire (récente 8 000 car. / ancienne 4 000 car.), pointeurs externes et workflow du soir avant 1 h 00.\n\nAudit complet, données JSON et 3 prompts gratuits sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/48_audit_muse_500m_tokens\n\nPortfolio & contact missions CTO / FinOps IA :\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AgentsIA #FinOps #IntelligenceArtificielle #CTO #AppliedAI",
+          "tags": [
+            "Meta Muse",
+            "Agents IA",
+            "Tokens LLM",
+            "FinOps IA",
+            "AppliedAI",
+            "CTO",
+            "Benchmark IA",
+            "Tayier AI"
+          ],
+          "topic": "Gouvernance mémoire et maîtrise des coûts d'agents IA en entreprise",
+          "youtube_url": "https://youtu.be/4R2SWcuVW30",
+          "privacy": "private",
+          "thumb_9x16": "studies/48_audit_muse_500m_tokens/media/thumb_48_fr_v10_short_9x16.jpg",
+          "playlist_id": "PLG9fIUBjbBXg",
+          "watch_url": "https://www.youtube.com/watch?v=4R2SWcuVW30",
+          "video_id": "4R2SWcuVW30",
+          "studio_url": "https://studio.youtube.com/video/4R2SWcuVW30/edit"
+        },
+        "en": {
+          "title": "Meta's Muse Burned 500M Tokens in 5 Days: Audit, 25% Errors & 3-Prompt Fix",
+          "description": "Real-world field audit of Meta's Muse AI agent: 500M weekly tokens gone in 5 days, -84% memory overhead after cleanup, and 25% fabricated phone numbers from summaries.\n\nMeasured facts in 59 seconds:\n1. You do not pay for an agent's replies — you pay for what it re-reads at every turn and at 1:00 AM.\n2. Verified cleanup: global memory dropped from 1,489,670 to 232,584 chars (-84%), logs -99%.\n3. Hidden hallucination trap: rewriting 60 business contacts from a summary invented 15 fake phone numbers (25%).\n4. Copy-paste 3-prompt fix: dual capped memory (8k recent / 4k archive), external file pointers, and pre-1AM verification.\n\nFull benchmark, raw JSON telemetry & 3 copy-paste prompts on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/48_audit_muse_500m_tokens\n\nPortfolio & enterprise AI audits:\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AIAgents #FinOps #LLM #CTO #AppliedAI",
+          "tags": [
+            "Meta Muse",
+            "AI Agents",
+            "LLM Tokens",
+            "FinOps",
+            "Enterprise AI",
+            "CTO",
+            "Benchmark",
+            "Tayier AI"
+          ],
+          "topic": "AI agent memory governance, token cost control, and summary hallucination prevention",
+          "youtube_url": "https://youtu.be/HkAyNkzt73Q",
+          "privacy": "private",
+          "thumb_9x16": "studies/48_audit_muse_500m_tokens/media/thumb_48_en_v10_short_9x16.jpg",
+          "playlist_id": "PLVQmEg28GHuM",
+          "watch_url": "https://www.youtube.com/watch?v=HkAyNkzt73Q",
+          "video_id": "HkAyNkzt73Q",
+          "studio_url": "https://studio.youtube.com/video/HkAyNkzt73Q/edit"
+        }
+      },
+      "individual_github_repo": "https://github.com/tayier-ai/audit-muse"
+    },
+    {
+      "priority": 2,
+      "study_id": "51",
+      "slug": "51_detached_mcp_277x_cost",
+      "github_folder_url": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/51_detached_mcp_277x_cost",
+      "topic": "Detached MCP Server Benchmarking (Zero IDE Memory)",
+      "publish_sequence_recommended": [
+        "1. LinkedIn Short Post (attach video + 1st comment GitHub/DEVto/YouTube)",
+        "2. GitHub Public study folder + charts + datasets (already hosted here)",
+        "3. DEV.to canonical mirror (canonical_url: https://tayier-ia.fr)",
+        "4. Day-3 LinkedIn Native Article + 1200x627 cover",
+        "5. YouTube Short (private -> public after thumbnail check in mobile studio)"
+      ],
+      "files_in_hub": {
+        "article_fr": "studies/51_detached_mcp_277x_cost/article_51_fr_v1.md",
+        "article_en": "studies/51_detached_mcp_277x_cost/article_51_en_v1.md",
+        "devto_fr": "studies/51_detached_mcp_277x_cost/kits_publication/01_devto/devto_article_51_fr_v1.md",
+        "devto_en": "studies/51_detached_mcp_277x_cost/kits_publication/01_devto/devto_article_51_en_v1.md",
+        "linkedin_post_fr": "studies/51_detached_mcp_277x_cost/kits_publication/02_linkedin/post_linkedin_51_fr_v1.md",
+        "linkedin_post_en": "studies/51_detached_mcp_277x_cost/kits_publication/02_linkedin/post_linkedin_51_en_v1.md",
+        "linkedin_article_fr": "studies/51_detached_mcp_277x_cost/kits_publication/02_linkedin/article_linkedin_51_fr_v1.md",
+        "linkedin_article_en": "studies/51_detached_mcp_277x_cost/kits_publication/02_linkedin/article_linkedin_51_en_v1.md",
+        "youtube_metadata": "studies/51_detached_mcp_277x_cost/kits_publication/youtube/youtube_metadata_fr_en.json"
+      },
+      "youtube": {
+        "fr": {
+          "title": "Claude Opus 5.6 vs Qwen4 hors IDE : 277× moins cher et 3 bugs cachés exposés",
+          "description": "Pourquoi vos tests IA dans l'IDE vous trompent : benchmark hors IDE à T = 0.0 sur 112 outils (GPT-6.3 Astra vs Claude Opus 5.6 vs Qwen4 vs Gemma 4).\n\nCe que le détachement réel a révélé :\n1. Protocole aveugle sans historique de session sur 2 tâches métier complètes (coût total : 1,97 $).\n2. GPT-6.3 Astra (8/8, 64,1 s, 293 $/1k) bat Claude Opus 5.6 (7/8, 118,1 s, 685 $/1k).\n3. Sur une tâche bien cadrée, Qwen4 35B-A3B égale les grands phares pour 1,87 $/1k (282× moins cher qu'Opus ; 277× en moyenne globale). Gemma 4 31B atteint 15,6 s.\n4. Les petits modèles ont exposé 3 bugs silencieux du serveur qu'aucun modèle phare dans l'IDE n'avait signalés.\n\nÉtude complète, graphiques & autopsie des 3 bugs sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/51_detached_mcp_277x_cost\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#MCP #AgentsIA #ClaudeOpus #Qwen4 #AppliedAI",
+          "tags": [
+            "MCP",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "Qwen4",
+            "Gemma 4",
+            "Benchmark IA",
+            "FinOps",
+            "Tayier AI"
+          ],
+          "topic": "Test de détachement hors IDE des serveurs MCP et réduction de coût 277x",
+          "youtube_url": "https://youtu.be/B-1Gdzb9Ro4",
+          "privacy": "private",
+          "thumb_9x16": "studies/51_detached_mcp_277x_cost/media/thumb_51_fr_v10_9x16.jpg",
+          "playlist_id": "PLG9fIUBjbBXg",
+          "watch_url": "https://www.youtube.com/watch?v=B-1Gdzb9Ro4",
+          "video_id": "B-1Gdzb9Ro4",
+          "studio_url": "https://studio.youtube.com/video/B-1Gdzb9Ro4/edit"
+        },
+        "en": {
+          "title": "Claude Opus 5.6 vs Qwen4 Detached: 277x Cheaper & 3 Hidden Bugs Exposed",
+          "description": "Why green IDE tests lie in production: blind zero-memory benchmark across 112 tools (GPT-6.3 Astra vs Claude Opus 5.6 vs Qwen4 35B-A3B vs Gemma 4 31B).\n\nKey field findings at T = 0.0:\n1. GPT-6.3 Astra (8/8, 64.1s, $293.04/1k) beats Claude Opus 5.6 (7/8, 118.1s, $684.51/1k).\n2. On a clearly scoped workflow, Qwen4 35B-A3B matches flagships at $1.87/1k (282x cheaper than Opus; 277x overall at $2.47/1k).\n3. Gemma 4 31B runs in 15.6s (7.6x faster than Opus).\n4. Small models exposed 3 silent server & validator bugs hidden inside IDE sessions.\n\nFull benchmark, raw JSON telemetry & bug autopsy on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/51_detached_mcp_277x_cost\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#MCP #AIAgents #ClaudeOpus #Qwen4 #CTO",
+          "tags": [
+            "MCP",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "Qwen4",
+            "Gemma 4",
+            "AI Agents",
+            "LLM Benchmark",
+            "Tayier AI"
+          ],
+          "topic": "Blind outside-IDE MCP tool server reliability and cost optimization",
+          "youtube_url": "https://youtu.be/z_8Sk6rA16s",
+          "privacy": "private",
+          "thumb_9x16": "studies/51_detached_mcp_277x_cost/media/thumb_51_en_v10_9x16.jpg",
+          "playlist_id": "PLVQmEg28GHuM",
+          "watch_url": "https://www.youtube.com/watch?v=z_8Sk6rA16s",
+          "video_id": "z_8Sk6rA16s",
+          "studio_url": "https://studio.youtube.com/video/z_8Sk6rA16s/edit"
+        }
+      },
+      "individual_github_repo": "https://github.com/tayier-ai/detached-mcp-benchmark"
+    },
+    {
+      "priority": 3,
+      "study_id": "52",
+      "slug": "52_ai_thumbnails_39_vs_140",
+      "github_folder_url": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/52_ai_thumbnails_39_vs_140",
+      "topic": "Enterprise Brand Image Generation Benchmark (9:16)",
+      "publish_sequence_recommended": [
+        "1. LinkedIn Short Post (attach video + 1st comment GitHub/DEVto/YouTube)",
+        "2. GitHub Public study folder + charts + datasets (already hosted here)",
+        "3. DEV.to canonical mirror (canonical_url: https://tayier-ia.fr)",
+        "4. Day-3 LinkedIn Native Article + 1200x627 cover",
+        "5. YouTube Short (private -> public after thumbnail check in mobile studio)"
+      ],
+      "files_in_hub": {
+        "article_fr": "studies/52_ai_thumbnails_39_vs_140/article_52_fr_v1.md",
+        "article_en": "studies/52_ai_thumbnails_39_vs_140/article_52_en_v1.md",
+        "devto_fr": "studies/52_ai_thumbnails_39_vs_140/kits_publication/01_devto/devto_article_52_fr_v1.md",
+        "devto_en": "studies/52_ai_thumbnails_39_vs_140/kits_publication/01_devto/devto_article_52_en_v1.md",
+        "linkedin_post_fr": "studies/52_ai_thumbnails_39_vs_140/kits_publication/02_linkedin/post_linkedin_52_fr_v1.md",
+        "linkedin_post_en": "studies/52_ai_thumbnails_39_vs_140/kits_publication/02_linkedin/post_linkedin_52_en_v1.md",
+        "linkedin_article_fr": "studies/52_ai_thumbnails_39_vs_140/kits_publication/02_linkedin/article_linkedin_52_fr_v1.md",
+        "linkedin_article_en": "studies/52_ai_thumbnails_39_vs_140/kits_publication/02_linkedin/article_linkedin_52_en_v1.md",
+        "youtube_metadata": "studies/52_ai_thumbnails_39_vs_140/kits_publication/youtube/youtube_metadata_fr_en.json"
+      },
+      "youtube": {
+        "fr": {
+          "title": "Nano Banana 2.1 ($39/1k) vs GPT-5.4 & Gemini 3 Pro ($140/1k) : miniatures 9:16",
+          "description": "Benchmark d'images 9:16 en conditions réelles d'entreprise : qui respecte un logo officiel, une mascotte et du texte français sans faute ?\n\nRésultats face à face sur le challenge Muse 48 :\n1. GPT-5.4 Image-2 (Grand) : 9,8/10 mais 139,73 $/1k et 68,7 s par image.\n2. Nano Banana 2.1 (Petit) : 9,5/10, logo bleu exact, mascotte intacte, zéro faute FR en 8,7 s pour 39,36 $/1k (3,5× moins cher, 7,9× plus rapide).\n3. Gemini 3 Pro Image (Grand, 140,30 $/1k) : 8,5/10, perd le bleu du logo et change la couleur de la peluche.\n4. Audit OpenRouter : sur 491 modèles, seuls 10 génèrent des images (100 % US, 0 % UE/Chine).\n\nPlanche comparative & résultats complets sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/52_ai_thumbnails_39_vs_140\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#IA #Design #Ecommerce #ImageAI #Marketing",
+          "tags": [
+            "Nano Banana 2.1",
+            "GPT-5.4 Image-2",
+            "Gemini 3 Pro",
+            "Miniatures IA",
+            "Design",
+            "Ecommerce",
+            "Tayier AI"
+          ],
+          "topic": "Comparatif modèles d'images IA pour fidélité logo, mascotte et typographie FR",
+          "youtube_url": "https://youtu.be/bMR3Dr0AZBo",
+          "privacy": "private",
+          "thumb_9x16": "studies/52_ai_thumbnails_39_vs_140/media/thumb_52_fr_v10_9x16.jpg",
+          "playlist_id": "PLG9fIUBjbBXg",
+          "watch_url": "https://www.youtube.com/watch?v=bMR3Dr0AZBo",
+          "video_id": "bMR3Dr0AZBo",
+          "studio_url": "https://studio.youtube.com/video/bMR3Dr0AZBo/edit"
+        },
+        "en": {
+          "title": "Nano Banana 2.1 ($39/1k) Beats Google's $140/1k Flagship on 9:16 Brand Fidelity",
+          "description": "Enterprise 9:16 brand-consistency benchmark: preserving an exact official logo, a brand mascot, and typo-free accented copy from a reference image.\n\nHead-to-head results on the Muse 48 test:\n1. GPT-5.4 Image-2 (Flagship): 9.8/10 visual detail, yet $139.73/1k and 68.7 seconds per thumbnail.\n2. Nano Banana 2.1 (Small ROI Winner): 9.5/10 — exact blue logo, faithful mascot, zero typos in 8.7s at $39.36/1k (3.5x cheaper, 7.9x faster).\n3. Gemini 3 Pro Image (Flagship, $140.30/1k): 8.5/10 — dropped logo color and shifted mascot color.\n4. OpenRouter audit (491 models): only 10 real image models available, 100% US vendors.\n\nComparison board & full telemetry on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/52_ai_thumbnails_39_vs_140\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AI #Design #Ecommerce #ImageGeneration #AppliedAI",
+          "tags": [
+            "Nano Banana 2.1",
+            "GPT-5.4 Image-2",
+            "Gemini 3 Pro",
+            "AI Thumbnails",
+            "Brand Fidelity",
+            "Tayier AI"
+          ],
+          "topic": "Enterprise AI image model ROI, speed, and brand fidelity benchmark",
+          "youtube_url": "https://youtu.be/bKAz-NppGBA",
+          "privacy": "private",
+          "thumb_9x16": "studies/52_ai_thumbnails_39_vs_140/media/thumb_52_en_v10_9x16.jpg",
+          "playlist_id": "PLVQmEg28GHuM",
+          "watch_url": "https://www.youtube.com/watch?v=bKAz-NppGBA",
+          "video_id": "bKAz-NppGBA",
+          "studio_url": "https://studio.youtube.com/video/bKAz-NppGBA/edit"
+        }
+      },
+      "individual_github_repo": "https://github.com/tayier-ai/ai-9x16-thumbnail-benchmark"
+    },
+    {
+      "priority": 4,
+      "study_id": "49",
+      "slug": "49_ai_qa_tester_00034_vs_500eur",
+      "github_folder_url": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/49_ai_qa_tester_00034_vs_500eur",
+      "topic": "Automated Desktop & Web QA Using Small LLMs ($0.00034 vs €500/day)",
+      "publish_sequence_recommended": [
+        "1. LinkedIn Short Post (attach video + 1st comment GitHub/DEVto/YouTube)",
+        "2. GitHub Public study folder + charts + datasets (already hosted here)",
+        "3. DEV.to canonical mirror (canonical_url: https://tayier-ia.fr)",
+        "4. Day-3 LinkedIn Native Article + 1200x627 cover",
+        "5. YouTube Short (private -> public after thumbnail check in mobile studio)"
+      ],
+      "files_in_hub": {
+        "article_fr": "studies/49_ai_qa_tester_00034_vs_500eur/article_49_fr_v1.md",
+        "article_en": "studies/49_ai_qa_tester_00034_vs_500eur/article_49_en_v1.md",
+        "devto_fr": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/01_devto/devto_article_49_fr_v1.md",
+        "devto_en": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/01_devto/devto_article_49_en_v1.md",
+        "linkedin_post_fr": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/02_linkedin/post_linkedin_49_fr_v1.md",
+        "linkedin_post_en": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/02_linkedin/post_linkedin_49_en_v1.md",
+        "linkedin_article_fr": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/02_linkedin/article_linkedin_49_fr_v1.md",
+        "linkedin_article_en": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/02_linkedin/article_linkedin_49_en_v1.md",
+        "youtube_metadata": "studies/49_ai_qa_tester_00034_vs_500eur/kits_publication/youtube/youtube_metadata_fr_en.json"
+      },
+      "youtube": {
+        "fr": {
+          "title": "Testeur QA humain 500 €/jour vs petit LLM à $0,00034 : 7 modèles sur 3 niveaux",
+          "description": "7 petits LLM testés à T = 0.0 sur notre validateur QA 3-en-1 (application desktop cassée vs réparée sur 7 vrais fichiers) pour un coût total de $0,00449.\n\nCe que le test a prouvé :\n1. 100 % des 7 modèles réussissent la découverte d'outils (N1) et le pilotage E2E (N2) : 6/6.\n2. Sous plafond max_tokens = 900 au Niveau 3, 4 modèles chutent à 0/3 (chaîne vide ou JSON tronqué).\n3. 3 champions à 9/9 dès le 1er essai : Gemini 3.5 Flash-Lite (9,83/10, $0,00034, 1,46 s), Gemma 4 31B (9,81/10, $0,00044) et GPT-5.4 Nano (9,65/10).\n4. Contre-épreuve à 2 048 tokens : les 4 modèles en échec passent à 3/3.\n\nÉtude complète, matrice et contre-épreuve sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/49_ai_qa_tester_00034_vs_500eur\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#QA #Automatisation #AgentsIA #Playwright #CTO",
+          "tags": [
+            "QA Automatisation",
+            "Gemini 3.5 Flash-Lite",
+            "Gemma 4",
+            "Playwright",
+            "Petit LLM",
+            "Tayier AI"
+          ],
+          "topic": "Automatisation QA desktop et web par petits modèles IA face au plafond de tokens",
+          "youtube_url": "https://youtu.be/mTMzs7dmXc8",
+          "privacy": "private",
+          "thumb_9x16": "studies/49_ai_qa_tester_00034_vs_500eur/media/t49_fr_9x16.jpg",
+          "playlist_id": "PLG9fIUBjbBXg",
+          "watch_url": "https://www.youtube.com/watch?v=mTMzs7dmXc8",
+          "video_id": "mTMzs7dmXc8",
+          "studio_url": "https://studio.youtube.com/video/mTMzs7dmXc8/edit"
+        },
+        "en": {
+          "title": "€500/Day QA Tester vs $0.00034 Small LLM: 7 Models Tested Across 3 Levels",
+          "description": "7 small LLMs benchmarked live (T = 0.0) orchestrating a 3-in-1 synthetic human validator across a broken desktop installer and 7 real user file formats for $0.00449 combined total cost.\n\nKey findings:\n1. All 7 models scored 6/6 on Levels 1 & 2 (tool discovery + live E2E testing).\n2. Under max_tokens = 900 at Level 3, 4 models dropped to 0/3 (empty output or truncated JSON).\n3. 3 first-pass winners (9/9): Gemini 3.5 Flash-Lite (9.83/10, $0.00034, 1.46s), Gemma 4 31B (9.81/10, $0.00044), GPT-5.4 Nano (9.65/10).\n4. Retest at 2,048 tokens: all 4 blocked models recovered to 3/3 PASS.\n\nFull study & matrix on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/49_ai_qa_tester_00034_vs_500eur\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#QA #Automation #AIAgents #Playwright #LLM",
+          "tags": [
+            "QA Automation",
+            "Gemini Flash-Lite",
+            "Gemma 4",
+            "Playwright",
+            "Small LLM",
+            "Tayier AI"
+          ],
+          "topic": "Automated E2E desktop/web QA using sub-cent small LLMs",
+          "youtube_url": "https://youtu.be/nEwgiyL27L8",
+          "privacy": "private",
+          "thumb_9x16": "studies/49_ai_qa_tester_00034_vs_500eur/media/t49_en_9x16.jpg",
+          "playlist_id": "PLVQmEg28GHuM",
+          "watch_url": "https://www.youtube.com/watch?v=nEwgiyL27L8",
+          "video_id": "nEwgiyL27L8",
+          "studio_url": "https://studio.youtube.com/video/nEwgiyL27L8/edit"
+        }
+      },
+      "individual_github_repo": "https://github.com/tayier-ai/ai-qa-tester-benchmark"
+    },
+    {
+      "priority": 5,
+      "study_id": "46",
+      "slug": "46_tech_medals_40_tools",
+      "github_folder_url": "https://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/46_tech_medals_40_tools",
+      "topic": "2026 Enterprise AI Stack Awards (40 Tested Technologies)",
+      "publish_sequence_recommended": [
+        "1. LinkedIn Short Post (attach video + 1st comment GitHub/DEVto/YouTube)",
+        "2. GitHub Public study folder + charts + datasets (already hosted here)",
+        "3. DEV.to canonical mirror (canonical_url: https://tayier-ia.fr)",
+        "4. Day-3 LinkedIn Native Article + 1200x627 cover",
+        "5. YouTube Short (private -> public after thumbnail check in mobile studio)"
+      ],
+      "files_in_hub": {
+        "article_fr": "studies/46_tech_medals_40_tools/article_46_fr_v1.md",
+        "article_en": "studies/46_tech_medals_40_tools/article_46_en_v1.md",
+        "devto_fr": "studies/46_tech_medals_40_tools/kits_publication/01_devto/devto_article_46_fr_v1.md",
+        "devto_en": "studies/46_tech_medals_40_tools/kits_publication/01_devto/devto_article_46_en_v1.md",
+        "linkedin_post_fr": "studies/46_tech_medals_40_tools/kits_publication/02_linkedin/post_linkedin_46_fr_v1.md",
+        "linkedin_post_en": "studies/46_tech_medals_40_tools/kits_publication/02_linkedin/post_linkedin_46_en_v1.md",
+        "linkedin_article_fr": "studies/46_tech_medals_40_tools/kits_publication/02_linkedin/article_linkedin_46_fr_v1.md",
+        "linkedin_article_en": "studies/46_tech_medals_40_tools/kits_publication/02_linkedin/article_linkedin_46_en_v1.md",
+        "youtube_metadata": "studies/46_tech_medals_40_tools/kits_publication/youtube/youtube_metadata_fr_en.json"
+      },
+      "youtube": {
+        "fr": {
+          "title": "DeepSeek vs Claude Opus 5.6 : 40 outils IA classés en 4 médailles (54× moins cher)",
+          "description": "Palmarès 2026 sur 40 briques IA testées à T = 0.0 (11 LLM, 4 moteurs RGPD CPU sans GPU, RAG/PDF, stacks backend et QA) classées en Or, Argent, Bronze et Perdants.\n\nPoints clés vérifiés :\n1. DeepSeek v4.1 Flash (93,3 %, $0,19/1k) égale Claude Opus 5.6 ($10,24/1k) à 54,6× moins cher.\n2. GPT-6.3 Astra ($15,76/1k — 83× DeepSeek) retombe à 67 % sur les litiges ; GPT-5.4 Nano chute à 0/3 en litiges.\n3. Confidentialité RGPD sur CPU : nym-pii-q4 + Regex atteint 95,3 % F1 dans 235,8 Mo RAM à 0 $ API (vs GLiNER 1,71 Go RAM).\n4. Routage hybride 90/10 = −95 % de facture API.\n\nTableaux des 40 outils & autopsie sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/46_tech_medals_40_tools\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#IntelligenceArtificielle #DeepSeek #ClaudeOpus #RGPD #AppliedAI",
+          "tags": [
+            "DeepSeek",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "RGPD CPU",
+            "Palmarès IA",
+            "FinOps",
+            "Tayier AI"
+          ],
+          "topic": "Palmarès 4 médailles sur 40 technologies IA (LLM, confidentialité CPU, RAG, QA)",
+          "youtube_url": "https://youtu.be/XPfqVWRkwKo",
+          "privacy": "private",
+          "thumb_9x16": "studies/46_tech_medals_40_tools/media/thumb_46_fr_v10_9x16.jpg",
+          "playlist_id": "PLG9fIUBjbBXg",
+          "watch_url": "https://www.youtube.com/watch?v=XPfqVWRkwKo",
+          "video_id": "XPfqVWRkwKo",
+          "studio_url": "https://studio.youtube.com/video/XPfqVWRkwKo/edit"
+        },
+        "en": {
+          "title": "DeepSeek vs Claude Opus 5.6: 40 AI Tools Ranked in 4 Medals (54x Lower Cost)",
+          "description": "2026 enterprise AI awards across 40 tools tested live at T = 0.0 (11 LLMs, 4 CPU-only PII redaction engines, PDF/RAG stacks, backend & QA) ranked into Gold, Silver, Bronze & Losers.\n\nMeasured highlights:\n1. DeepSeek v4.1 Flash (93.3%, $0.19/1k) matches Claude Opus 5.6 ($10.24/1k) at 54.6x lower cost.\n2. GPT-6.3 Astra ($15.76/1k — 83x DeepSeek) drops to 67% on disputes; GPT-5.4 Nano hits 0/3 on trapped disputes.\n3. CPU-only GDPR privacy: nym-pii-q4 + Regex reaches 95.3% F1 in 235.8 MB RAM at $0 API cost (vs GLiNER 1.71 GB).\n4. 90/10 hybrid routing cuts monthly LLM bills by 95%.\n\nFull 40-tool ranking & failure autopsy on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/46_tech_medals_40_tools\n\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#DeepSeek #ClaudeOpus #AIStack #Privacy #AppliedAI",
+          "tags": [
+            "DeepSeek",
+            "Claude Opus 5.6",
+            "GPT-6.3 Astra",
+            "CPU Privacy",
+            "AI Benchmark",
+            "Tayier AI"
+          ],
+          "topic": "2026 enterprise AI stack awards across 40 tested tools",
+          "youtube_url": "https://youtu.be/kvlbRnky2js",
+          "privacy": "private",
+          "thumb_9x16": "studies/46_tech_medals_40_tools/media/thumb_46_en_v10_9x16.jpg",
+          "playlist_id": "PLVQmEg28GHuM",
+          "watch_url": "https://www.youtube.com/watch?v=kvlbRnky2js",
+          "video_id": "kvlbRnky2js",
+          "studio_url": "https://studio.youtube.com/video/kvlbRnky2js/edit"
+        }
+      },
+      "individual_github_repo": "https://github.com/tayier-ai/enterprise-ai-40-tools-awards"
+    }
+  ],
+  "playlists_youtube": {
+    "short_fr": {
+      "id": "PLG9fIUBjbBXg",
+      "title": "Shorts IA — Français"
+    },
+    "short_en": {
+      "id": "PLVQmEg28GHuM",
+      "title": "AI Shorts — English"
+    },
+    "long_fr": {
+      "id": "PLaXjvf35tvZQ",
+      "title": "Études IA — Français"
+    },
+    "long_en": {
+      "id": "PLNOW7MWn84kE",
+      "title": "AI Research — English"
+    }
+  }
+}

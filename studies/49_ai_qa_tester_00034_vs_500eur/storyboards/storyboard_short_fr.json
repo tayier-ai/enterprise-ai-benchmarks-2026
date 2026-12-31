@@ -1,0 +1,251 @@
+{
+  "study_id": "49",
+  "format_key": "short",
+  "lang": "fr",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "Testeur QA humain 500 €/jour vs petit LLM à $0,00034 : 7 modèles sur 3 niveaux",
+  "subtitle": "Coût total des 7 modèles : $0,00449 · Contre-épreuve à 2 048 tokens",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/49_ai_qa_tester_00034_vs_500eur/article_49_fr_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+22%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/49_ai_qa_tester_00034_vs_500eur/media/t49_fr_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/49_ai_qa_tester_00034_vs_500eur/media/t49_fr_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "7 petits LLM testés à T=0.0 pour un coût cumulé de $0.00449 face à 500 €/jour manuel",
+      "source_ref": "article_49_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "Gemini 3.5 Flash-Lite 9.83/10 ($0.00034, 1.46s), Gemma 4 31B 9.81/10 ($0.00044), GPT-5.4 Nano 9.65/10",
+      "source_ref": "article_49_fr_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "Sous max_tokens=900, 4 modèles échouent au Niveau 3 (0/3) et passent tous à 3/3 à 2048 tokens",
+      "source_ref": "article_49_fr_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "RECETTE LOGICIELLE IA",
+      "headline": "500 €/jour de test manuel vs un petit modèle à $0,00034 ?",
+      "highlight": "$0,00034",
+      "narration": "Payer cinq cents euros par jour pour tester votre application avant livraison ? On a mis sept petits modèles sur notre validateur pour moins d'un demi-centime au total.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Test réel sans simulation · T = 0.0",
+        "hero_stat": "$0,00034",
+        "hero_unit": "par audit 3 niveaux · 7 petits modèles"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "PROTOCOLE 3 NIVEAUX",
+      "headline": "Application cassée, appli réparée et 7 vrais fichiers",
+      "highlight": "7 vrais fichiers",
+      "narration": "Chaque modèle choisit les bonnes sondes, teste une copie cassée au démarrage puis l'application réparée sur sept vrais fichiers, avant d'écrire le plan de correction.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Niveau 1 : Choix des sondes",
+            "desc": "Contrôle packaging desktop et clics écran"
+          },
+          {
+            "title": "Niveau 2 : Cassée vs réparée",
+            "desc": "Trouver 2 anomalies P0 puis ouvrir 7 vrais fichiers"
+          },
+          {
+            "title": "Niveau 3 : Plan JSON strict",
+            "desc": "Citer les fichiers exacts à corriger"
+          }
+        ],
+        "caption": "PDF, Excel, Word, CSV, e-mail, ZIP et JSON testés en direct"
+      }
+    },
+    {
+      "scene_id": "s03_matrice",
+      "kind": "image_showcase",
+      "chapter": "FRACTURE AU NIVEAU 3",
+      "headline": "100 % sur N1 et N2, puis 4 modèles chutent à 0/3",
+      "highlight": "4 modèles",
+      "narration": "Tous les sept modèles réussissent les deux premiers niveaux. Mais au troisième, quatre modèles tombent à zéro sous un plafond de neuf cents tokens.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/49_ai_qa_tester_00034_vs_500eur/media/02_matrice_art49_fr_v2.png",
+            "label": ""
+          }
+        ],
+        "caption": "Matrice réelle des 7 petits modèles sur les 3 niveaux"
+      }
+    },
+    {
+      "scene_id": "s04_table",
+      "kind": "table_compare",
+      "chapter": "CLASSEMENT DES 7 MODÈLES",
+      "headline": "3 champions à 9/9 dès 0,00034 $ en 1,46 s",
+      "highlight": "9,83 / 10",
+      "narration": "Gemini trois point cinq Flash Lite gagne à neuf quatre-vingt-trois sur dix, suivi par Gemma quatre open-weights et GPT cinq quatre Nano.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Modèle",
+          "N1-N3",
+          "Latence",
+          "Score"
+        ],
+        "rows": [
+          {
+            "name": "Gemini 3.5 Flash-Lite",
+            "badge": "1er",
+            "highlight": true,
+            "cells": [
+              "9/9",
+              "1,46 s",
+              "9,83 ($0.00034)"
+            ]
+          },
+          {
+            "name": "Gemma 4 31B",
+            "badge": "Open",
+            "highlight": true,
+            "cells": [
+              "9/9",
+              "1,62 s",
+              "9,81 ($0.00044)"
+            ]
+          },
+          {
+            "name": "GPT-5.4 Nano",
+            "badge": "3e",
+            "cells": [
+              "9/9",
+              "2,70 s",
+              "9,65 ($0.00104)"
+            ]
+          },
+          {
+            "name": "Mistral 5 Nano",
+            "badge": "UE",
+            "cells": [
+              "6/9",
+              "3,75 s",
+              "6,61 ($0.00033)"
+            ]
+          },
+          {
+            "name": "DeepSeek V4.1 Flash",
+            "badge": "CN",
+            "cells": [
+              "6/9",
+              "3,52 s",
+              "6,59 ($0.00080)"
+            ]
+          },
+          {
+            "name": "Claude Haiku 5.5",
+            "badge": "US",
+            "cells": [
+              "6/9",
+              "4,09 s",
+              "6,52 ($0.00096)"
+            ]
+          },
+          {
+            "name": "Qwen4 35B-A3B",
+            "badge": "CN",
+            "cells": [
+              "6/9",
+              "5,11 s",
+              "6,45 ($0.00058)"
+            ]
+          }
+        ],
+        "caption": "Coût cumulé des 7 modèles : 0,00449 $"
+      }
+    },
+    {
+      "scene_id": "s05_chart_roi",
+      "kind": "image_showcase",
+      "chapter": "SCORE VS 500 €/JOUR",
+      "headline": "0,34 $ les 1 000 tests vs 500 € par journée",
+      "highlight": "0,34 $",
+      "narration": "Sur cette échelle logarithmique, mille tests complets coûtent trente-quatre centimes face à cinq cents euros pour une journée humaine.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/49_ai_qa_tester_00034_vs_500eur/media/01_v12_fr_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Gemini 3.5 Lite ($0,34/1k) & Gemma 4 31B ($0,44/1k)"
+      }
+    },
+    {
+      "scene_id": "s06_retest",
+      "kind": "limits",
+      "chapter": "POURQUOI LES 4 ONT ÉCHOUÉ",
+      "headline": "Plafond 900 tokens : contre-épreuve 100 % à 2 048",
+      "highlight": "2 048 tokens",
+      "narration": "Mistral cinq et Qwen4 ont saturé leur réflexion dans neuf cents tokens ; DeepSeek et Haiku ont coupé leur JSON. À deux mille quarante-huit tokens, tous réussissent.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Mistral 5 & Qwen4 (vide)",
+            "desc": "Saturés sous 900 tok → 3/3 à 2 048 tok"
+          },
+          {
+            "title": "DeepSeek & Haiku (coupé)",
+            "desc": "Trop verbeux → 3/3 à 2 048 tok"
+          },
+          {
+            "title": "Séparer code et IA",
+            "desc": "Sondes déterministes, IA en orchestration"
+          }
+        ],
+        "caption": "Contre-épreuve validée : 4/4 rétablis à 3,0/3,0"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "RÈGLE LUNDI MATIN",
+      "headline": "Gardez Playwright déterministe · Orchestrez à $0,0004",
+      "highlight": "$0,0004",
+      "narration": "Fixez un plancher à deux mille quarante-huit tokens, gardez vos sondes déterministes et pilotez la recette pour moins d'un demi-centime. Étude complète sur GitHub.",
+      "source_ref": "article_49_fr_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Matrice, données brutes & protocole sur github.com/tayier-ai",
+        "hero_stat": "9,83/10",
+        "hero_unit": "à 0,00034 $/run · 0 bug livré au client",
+        "sig_left": "TAYIER AI · AUDIT QA 3-EN-1",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}

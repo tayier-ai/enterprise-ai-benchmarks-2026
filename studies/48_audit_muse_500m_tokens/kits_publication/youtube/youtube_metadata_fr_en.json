@@ -1,0 +1,50 @@
+{
+  "fr": {
+    "title": "Meta Muse brûle 500M de tokens en 5 jours : audit complet et méthode (−84 % mémoire)",
+    "description": "Audit terrain de l'agent IA Muse (Meta) : 500 millions de tokens épuisés en 5 jours, −84 % de mémoire et 25 % de contacts corrompus par les résumés.\n\nCe que cette vidéo prouve en 59 secondes :\n1. On ne paie pas les réponses d'un agent, on paie ce qu'il relit chaque nuit.\n2. Compression vérifiée : mémoire globale réduite de 1 489 670 à 232 584 caractères (−84 %) et journaux réduits de 99 %.\n3. Risque caché : 15 numéros faux inventés sur 60 contacts (25 %) lors d'une synthèse.\n4. Solution gratuite : Double mémoire (récente 8 000 car. / ancienne 4 000 car.), pointeurs externes et workflow du soir avant 1 h 00.\n\nAudit complet, données JSON et 3 prompts gratuits sur GitHub :\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/48_audit_muse_500m_tokens\n\nPortfolio & contact missions CTO / FinOps IA :\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AgentsIA #FinOps #IntelligenceArtificielle #CTO #AppliedAI",
+    "tags": [
+      "Meta Muse",
+      "Agents IA",
+      "Tokens LLM",
+      "FinOps IA",
+      "AppliedAI",
+      "CTO",
+      "Benchmark IA",
+      "Tayier AI"
+    ],
+    "topic": "Gouvernance mémoire et maîtrise des coûts d'agents IA en entreprise",
+    "youtube_url": "https://youtu.be/4R2SWcuVW30",
+    "privacy": "private",
+    "thumb_9x16": "studies/48_audit_muse_500m_tokens/media/thumb_48_fr_v10_short_9x16.jpg",
+    "playlist_id": "PLG9fIUBjbBXg",
+    "playlist_title": "Shorts IA — Français",
+    "individual_github_repo": "https://github.com/tayier-ai/audit-muse",
+    "watch_url": "https://www.youtube.com/watch?v=4R2SWcuVW30",
+    "video_id": "4R2SWcuVW30",
+    "studio_url": "https://studio.youtube.com/video/4R2SWcuVW30/edit"
+  },
+  "en": {
+    "title": "Meta's Muse Burned 500M Tokens in 5 Days: Audit, 25% Errors & 3-Prompt Fix",
+    "description": "Real-world field audit of Meta's Muse AI agent: 500M weekly tokens gone in 5 days, -84% memory overhead after cleanup, and 25% fabricated phone numbers from summaries.\n\nMeasured facts in 59 seconds:\n1. You do not pay for an agent's replies — you pay for what it re-reads at every turn and at 1:00 AM.\n2. Verified cleanup: global memory dropped from 1,489,670 to 232,584 chars (-84%), logs -99%.\n3. Hidden hallucination trap: rewriting 60 business contacts from a summary invented 15 fake phone numbers (25%).\n4. Copy-paste 3-prompt fix: dual capped memory (8k recent / 4k archive), external file pointers, and pre-1AM verification.\n\nFull benchmark, raw JSON telemetry & 3 copy-paste prompts on GitHub:\nhttps://github.com/tayier-ai/enterprise-ai-benchmarks-2026/tree/main/studies/48_audit_muse_500m_tokens\n\nPortfolio & enterprise AI audits:\nhttps://tayier-ia.fr | tayier@tayier-ia.fr\n\n#AIAgents #FinOps #LLM #CTO #AppliedAI",
+    "tags": [
+      "Meta Muse",
+      "AI Agents",
+      "LLM Tokens",
+      "FinOps",
+      "Enterprise AI",
+      "CTO",
+      "Benchmark",
+      "Tayier AI"
+    ],
+    "topic": "AI agent memory governance, token cost control, and summary hallucination prevention",
+    "youtube_url": "https://youtu.be/HkAyNkzt73Q",
+    "privacy": "private",
+    "thumb_9x16": "studies/48_audit_muse_500m_tokens/media/thumb_48_en_v10_short_9x16.jpg",
+    "playlist_id": "PLVQmEg28GHuM",
+    "playlist_title": "AI Shorts — English",
+    "individual_github_repo": "https://github.com/tayier-ai/audit-muse",
+    "watch_url": "https://www.youtube.com/watch?v=HkAyNkzt73Q",
+    "video_id": "HkAyNkzt73Q",
+    "studio_url": "https://studio.youtube.com/video/HkAyNkzt73Q/edit"
+  }
+}

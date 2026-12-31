@@ -1,0 +1,224 @@
+{
+  "study_id": "51",
+  "format_key": "short",
+  "lang": "en",
+  "resolution": [
+    1080,
+    1920
+  ],
+  "fps": 24,
+  "title": "Claude Opus 5.6 vs Qwen4 Detached: 277x Cheaper & 3 Hidden Bugs Exposed",
+  "subtitle": "Blind zero-memory test across 112 tools · T=0.0",
+  "music_path": "Ascent.mp3",
+  "source_article_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/article_51_en_v1.md",
+  "voice_override": "en-US-BrianMultilingualNeural",
+  "rate_override": "+28%",
+  "subtitle_style": "editorial_karaoke_2l",
+  "intro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/thumb_51_en_v10_9x16.jpg",
+  "outro_thumb_path": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/thumb_51_en_v8_9x16.jpg",
+  "claims": [
+    {
+      "claim_id": "c1",
+      "statement": "Qwen4 35B-A3B costs $2.47/1k vs $684.51/1k for Claude Opus 5.6 (277x cheaper)",
+      "source_ref": "article_51_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c2",
+      "statement": "GPT-6.3 Astra hits 8/8 in 64.1s at $293.04/1k; Gemma 4 31B runs in 15.6s",
+      "source_ref": "article_51_en_v1.md",
+      "verified": true
+    },
+    {
+      "claim_id": "c3",
+      "statement": "3 silent server & validator bugs exposed only when memory was cut",
+      "source_ref": "article_51_en_v1.md",
+      "verified": true
+    }
+  ],
+  "scenes": [
+    {
+      "scene_id": "s01_hook",
+      "kind": "hook",
+      "chapter": "DETACHED PRODUCTION AUDIT",
+      "headline": "Flawless inside your IDE, 277× too costly outside?",
+      "highlight": "277×",
+      "narration": "Your AI tool server looks flawless inside a coding IDE, yet breaks in production. Running blind, a two-dollar-forty-seven small model caught three hidden bugs.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Zero-memory blind test · 112 tools",
+        "hero_stat": "277×",
+        "hero_unit": "cheaper · 3 silent server bugs exposed"
+      }
+    },
+    {
+      "scene_id": "s02_protocole",
+      "kind": "context",
+      "chapter": "HOW WE TESTED OUTSIDE IDE",
+      "headline": "Zero chat memory across 112 tools & 2 workflows",
+      "highlight": "112 tools",
+      "narration": "In an IDE, flagships hide weak tool schemas behind session history. Cut that memory over an API, and cracks appear immediately across four tested models.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "Headless API reality",
+            "desc": "Zero conversation history, zero human hints"
+          },
+          {
+            "title": "2 end-to-end workflows",
+            "desc": "Thumbnail, storyboard, validation & comparison board"
+          },
+          {
+            "title": "4 models benchmarked",
+            "desc": "GPT-6.3 Astra, Opus 5.6, Qwen4 35B-A3B, Gemma 4 31B"
+          }
+        ],
+        "caption": "Total live experiment cost: $1.97"
+      }
+    },
+    {
+      "scene_id": "s03_tableau",
+      "kind": "table_compare",
+      "chapter": "4-MODEL FIELD RESULTS",
+      "headline": "GPT-6.3 Astra beats Opus 5.6 · Qwen4 ties at $1.87/1k",
+      "highlight": "$1.87/1k",
+      "narration": "GPT six point three Astra scores eight out of eight, beating Opus five point six. Qwen4 matches flagships on structured workflows at one dollar eighty-seven per thousand.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "columns": [
+          "Model",
+          "Score",
+          "Latency",
+          "Cost / 1k"
+        ],
+        "rows": [
+          {
+            "name": "GPT-6.3 Astra",
+            "badge": "Flagship",
+            "highlight": true,
+            "cells": [
+              "8 / 8",
+              "64.1 s",
+              "$293.04"
+            ]
+          },
+          {
+            "name": "Claude Opus 5.6",
+            "badge": "Flagship",
+            "cells": [
+              "7 / 8",
+              "118.1 s",
+              "$684.51"
+            ]
+          },
+          {
+            "name": "Qwen4 35B-A3B",
+            "badge": "Small",
+            "highlight": true,
+            "cells": [
+              "8/8* (4/4)",
+              "28.7 s",
+              "$2.47"
+            ]
+          },
+          {
+            "name": "Gemma 4 31B",
+            "badge": "Small",
+            "cells": [
+              "5/8 (8/8 ded.)",
+              "15.6 s",
+              "$5.17"
+            ]
+          }
+        ],
+        "caption": "On Task 1: Qwen4 at $1.87/1k = 282× cheaper than Opus"
+      }
+    },
+    {
+      "scene_id": "s04_chart_cost",
+      "kind": "image_showcase",
+      "chapter": "REAL SCORE VS COST",
+      "headline": "$2.47 vs $684.51 per 1,000 production runs",
+      "highlight": "$684.51",
+      "narration": "Between Claude Opus at nearly six hundred eighty-five dollars and Qwen4 at two dollars forty-seven, the cost drops by two hundred seventy-seven times.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/01_v12_en_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Verified log-scale chart · T = 0.0 outside IDE"
+      }
+    },
+    {
+      "scene_id": "s05_chart_speed",
+      "kind": "image_showcase",
+      "chapter": "EXECUTION LATENCY",
+      "headline": "Gemma 4 31B finishes in 15.6s (7.6× faster)",
+      "highlight": "15.6s",
+      "narration": "On speed, Gemma four finishes in fifteen point six seconds, seven point six times faster than Opus waiting nearly two minutes.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "images": [
+          {
+            "src": "articles/00_PUBLIC_HUB_BENCHMARKS_2026/hub_bundle_v1/studies/51_detached_mcp_277x_cost/media/02_latence_moyenne_en_mobile.png",
+            "label": ""
+          }
+        ],
+        "caption": "Gemma 4 reaches 100% PASS once tool contracts are explicit"
+      }
+    },
+    {
+      "scene_id": "s06_bugs",
+      "kind": "limits",
+      "chapter": "WHAT SMALL MODELS CAUGHT",
+      "headline": "3 silent bugs in our own server exposed and fixed",
+      "highlight": "3 bugs",
+      "narration": "Small models uncovered three silent bugs: a crash on missing optional fields, unreplaced placeholders passing checks, and an overly strict filter.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "items": [
+          {
+            "title": "1. Silent JS crash",
+            "desc": "Missing optional field handled via tolerant server parsing"
+          },
+          {
+            "title": "2. False-positive validator",
+            "desc": "Deterministic blocker added if skeleton placeholders remain"
+          },
+          {
+            "title": "3. Over-strict filter",
+            "desc": "Pattern tightened and locked with automated unit tests"
+          }
+        ],
+        "caption": "All three masked by IDE conversation memory"
+      }
+    },
+    {
+      "scene_id": "s07_verdict",
+      "kind": "verdict",
+      "chapter": "MONDAY-MORNING RULE",
+      "headline": "Crash-test tools with a small LLM before paying 277×",
+      "highlight": "277×",
+      "narration": "Crash-test your tool contracts with a small model first. Fix schemas before paying two hundred seventy-seven times more. Full study on GitHub.",
+      "source_ref": "article_51_en_v1.md",
+      "theme": "dark",
+      "payload": {
+        "kicker": "Full benchmark & bug autopsy on github.com/tayier-ai",
+        "hero_stat": "277×",
+        "hero_unit": "cheaper · 3 silent server bugs fixed",
+        "sig_left": "TAYIER AI · DETACHED AUDIT",
+        "sig_right": "tayier-ia.fr · 2026"
+      }
+    }
+  ]
+}
